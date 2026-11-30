@@ -1,85 +1,5 @@
 [
   {
-    "date": "2026-09-01",
-    "aggregate": {
-      "valid_days": 1,
-      "low_confidence_days": 4,
-      "sample_count_3d": 7,
-      "sample_count_5d": 7,
-      "validated_count": 7,
-      "aligned_count": 2,
-      "diverged_count": 2,
-      "aligned_ratio": 0.2857,
-      "direction_accuracy": 0.2857,
-      "correlation_3d": -0.0631,
-      "correlation_5d": 0.2321,
-      "confidence_calibration": -0.0631,
-      "calibration_strategy": "低相關",
-      "method_quality_score": 39.5356,
-      "topic_scores": {
-        "AI 伺服器與資料中心": 17.1783,
-        "綜合市場情緒": 1.53
-      },
-      "relation_stats": {
-        "新聞直接提及": {
-          "validated": 1,
-          "aligned": 0,
-          "diverged": 0,
-          "aligned_ratio": 0.0
-        },
-        "產業/供應鏈推估": {
-          "validated": 6,
-          "aligned": 2,
-          "diverged": 2,
-          "aligned_ratio": 0.3333
-        }
-      },
-      "keyword_returns": {
-        "綜合市場情緒": 0.51,
-        "AI 伺服器與資料中心": -2.0517
-      },
-      "overconfident_misses": [],
-      "keyword_company_learning": {
-        "sample_count": 5000,
-        "valid_sample_count": 5,
-        "pending_sample_count": 918,
-        "hit_rate_5d": 0.0,
-        "confidence_correlation_5d": null,
-        "avg_directional_return_5d": -9.7948,
-        "top_edges": [],
-        "weak_edges": []
-      },
-      "days": 5,
-      "minimum_required_samples": 15
-    },
-    "weight_adjustment": {
-      "updated": false,
-      "strategy": "樣本不足",
-      "reason": "近 5 日有效樣本 7 筆，低於 15 筆門檻，暫不調整權重。",
-      "weights_before": {
-        "news_heat_weight": 1.0,
-        "current_market_confirmation_weight": 1.5,
-        "historical_topic_score_weight": 0.7642,
-        "keyword_company_score_weight": 0.2,
-        "direct_mention_weight": 0.6,
-        "inferred_supply_chain_weight": 0.2,
-        "broad_topic_penalty": 0.5,
-        "price_divergence_penalty": 0.2
-      },
-      "weights_after": {
-        "news_heat_weight": 1.0,
-        "current_market_confirmation_weight": 1.5,
-        "historical_topic_score_weight": 0.7642,
-        "keyword_company_score_weight": 0.2,
-        "direct_mention_weight": 0.6,
-        "inferred_supply_chain_weight": 0.2,
-        "broad_topic_penalty": 0.5,
-        "price_divergence_penalty": 0.2
-      },
-      "changes": {}
-    }
-  },
-  {
     "date": "2026-09-02",
     "aggregate": {
       "valid_days": 3,
@@ -7327,6 +7247,78 @@
       "updated": false,
       "strategy": "樣本不足",
       "reason": "近 5 日有效樣本 0 筆，低於 15 筆門檻，暫不調整權重。",
+      "weights_before": {
+        "news_heat_weight": 1.0,
+        "current_market_confirmation_weight": 1.5,
+        "historical_topic_score_weight": 1.5,
+        "keyword_company_score_weight": 0.2,
+        "direct_mention_weight": 0.6465,
+        "inferred_supply_chain_weight": 0.2,
+        "broad_topic_penalty": 0.5,
+        "price_divergence_penalty": 0.2
+      },
+      "weights_after": {
+        "news_heat_weight": 1.0,
+        "current_market_confirmation_weight": 1.5,
+        "historical_topic_score_weight": 1.5,
+        "keyword_company_score_weight": 0.2,
+        "direct_mention_weight": 0.6465,
+        "inferred_supply_chain_weight": 0.2,
+        "broad_topic_penalty": 0.5,
+        "price_divergence_penalty": 0.2
+      },
+      "changes": {}
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "aggregate": {
+      "valid_days": 1,
+      "low_confidence_days": 4,
+      "sample_count_3d": 8,
+      "sample_count_5d": 7,
+      "validated_count": 8,
+      "aligned_count": 1,
+      "diverged_count": 7,
+      "aligned_ratio": 0.125,
+      "direction_accuracy": 0.125,
+      "correlation_3d": -0.8088,
+      "correlation_5d": 0.4851,
+      "confidence_calibration": -0.8088,
+      "calibration_strategy": "方向與信心皆需修正",
+      "method_quality_score": 10.736,
+      "topic_scores": {
+        "AI 伺服器與資料中心": 0.0
+      },
+      "relation_stats": {
+        "產業/供應鏈推估": {
+          "validated": 8,
+          "aligned": 1,
+          "diverged": 7,
+          "aligned_ratio": 0.125
+        }
+      },
+      "keyword_returns": {
+        "AI 伺服器與資料中心": -14.725
+      },
+      "overconfident_misses": [],
+      "keyword_company_learning": {
+        "sample_count": 5000,
+        "valid_sample_count": 0,
+        "pending_sample_count": 1158,
+        "hit_rate_5d": null,
+        "confidence_correlation_5d": null,
+        "avg_directional_return_5d": null,
+        "top_edges": [],
+        "weak_edges": []
+      },
+      "days": 5,
+      "minimum_required_samples": 15
+    },
+    "weight_adjustment": {
+      "updated": false,
+      "strategy": "樣本不足",
+      "reason": "近 5 日有效樣本 8 筆，低於 15 筆門檻，暫不調整權重。",
       "weights_before": {
         "news_heat_weight": 1.0,
         "current_market_confirmation_weight": 1.5,
