@@ -4,35 +4,34 @@
 
 ## 重點摘要
 
-1. **記憶體與 HBM 供應鏈**｜中性｜熱度 5｜市場確認 100.00｜同向 1/1
-2. **半導體與晶片供應鏈**｜中性｜熱度 6｜市場確認 N/A｜同向 0/0
-3. **新興題材：TradingKey**｜中性｜熱度 1｜市場確認 N/A｜同向 0/0
-4. **AI 伺服器與資料中心**｜正向｜熱度 19｜市場確認 16.93｜同向 4/8
-5. **散熱與液冷供應鏈**｜正向｜熱度 3｜市場確認 0.00｜同向 0/2
+1. **記憶體與 HBM 供應鏈**｜中性｜熱度 7｜市場確認 100.00｜同向 1/1
+2. **半導體與晶片供應鏈**｜中性｜熱度 8｜市場確認 N/A｜同向 0/0
+3. **散熱與液冷供應鏈**｜中性｜熱度 4｜市場確認 N/A｜同向 0/0
+4. **新興題材：TradingKey**｜中性｜熱度 1｜市場確認 N/A｜同向 0/0
+5. **新興題材：法人點名2散熱**｜中性｜熱度 1｜市場確認 N/A｜同向 0/0
 
 ## 市場驗證
 
 為避免循環驗證，相關係數使用「價格調整前」方向信心與股價報酬計算。
 
-- 3日相關係數：-0.03（樣本 13）
-- 5日相關係數：0.27（樣本 12）
-- 同向比例：5/13
+- 3日相關係數：-0.12（樣本 10）
+- 5日相關係數：0.30（樣本 9）
+- 同向比例：5/10
 
 | 話題 | 市場確認 | 同向 | 背離 | 3日方向報酬 | 5日方向報酬 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 記憶體與 HBM 供應鏈 | 100.00 | 1/1 | 0 | +26.42% | +31.80% |
 | 半導體與晶片供應鏈 | N/A | 0/0 | 0 | N/A | N/A |
+| 散熱與液冷供應鏈 | N/A | 0/0 | 0 | N/A | N/A |
 | 新興題材：TradingKey | N/A | 0/0 | 0 | N/A | N/A |
-| AI 伺服器與資料中心 | 16.93 | 4/8 | 3 | -6.03% | +7.02% |
-| 散熱與液冷供應鏈 | 0.00 | 0/2 | 1 | -12.79% | -11.43% |
-| 關稅與供應鏈轉移 | 0.00 | 0/2 | 1 | -12.79% | -11.43% |
-| 綜合市場情緒 | N/A | 0/0 | 0 | N/A | N/A |
+| 新興題材：法人點名2散熱 | N/A | 0/0 | 0 | N/A | N/A |
+| 綜合市場情緒 | 2.64 | 0/1 | 0 | +0.88% | -3.67% |
+| AI 伺服器與資料中心 | 17.22 | 4/8 | 3 | -5.93% | +7.15% |
 | 新興題材：MoneyDJ | N/A | 0/0 | 0 | N/A | N/A |
 
 ### 方法調整建議
 
-- 相關性偏弱；應提高同向價格確認權重，降低泛 AI、泛半導體等寬標籤推估權重。
-- 同向比例偏低；隔日排序應降低背離題材與低信心供應鏈推估。
+- 方向信心與股價呈負相關；應檢查正負向詞庫，並降低新聞直接提及但股價背離的權重。
 
 ## 每日迭代追蹤
 
@@ -53,21 +52,21 @@
 | 2026-11-30 | N/A | N/A | +100.00% | 1 |
 | 2026-12-01 | 0.03 | 0.45 | +66.67% | 12 |
 | 2026-12-03 | 0.22 | -0.25 | +60.00% | 15 |
-| 2026-12-04 | -0.03 | 0.27 | +38.46% | 13 |
+| 2026-12-04 | -0.12 | 0.30 | +50.00% | 10 |
 
 ## 歷史回測摘要
 
 - 回測日期：2026-12-04
-- 近5日 3日相關：-0.20
-- 近5日 5日相關：-0.16
-- 同向比例：+44.44%
+- 近5日 3日相關：-0.03
+- 近5日 5日相關：-0.06
+- 同向比例：+35.71%
 - 權重狀態：未調整
 
-- 方向準確度：+44.44%
-- 信心排序準確度：-0.20
-- 診斷：方向與信心皆需修正
+- 方向準確度：+35.71%
+- 信心排序準確度：-0.03
+- 診斷：低相關
 
-調整原因：近 5 日方向與信心排序皆偏弱，降低方向詞與供應鏈推估權重，並加重背離扣分。；關鍵詞×公司後續樣本有效 0 筆，未達 30 筆，不調整樣本權重
+調整原因：近 5 日有效樣本 14 筆，低於 15 筆門檻，暫不調整權重。
 
 ## 參考來源
 
@@ -98,13 +97,13 @@
 | 公司 | 關聯 | 方向性信心 | 3日 | 5日 | 現價 | 歷高 | 距高點 | 驗證 | EPS | PER | 營收 / YoY | 日期 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- | --- |
 | MU 美光 | 新聞直接提及 | 0.00 | -20.61% | N/A | 761.10 | 971.00 | -21.62% | 不適用 | N/A | N/A | N/A USD / N/A | N/A |
-| SNDK SanDisk | 新聞直接提及 | 0.00 | +12.57% | +37.37% | 101.12 | 291.88 | -65.36% | 不適用 | N/A | N/A | N/A USD / N/A | N/A |
+| SNDK SanDisk | 新聞直接提及 | 0.00 | -6.67% | -19.45% | 94.39 | 291.88 | -67.66% | 不適用 | N/A | N/A | N/A USD / N/A | N/A |
 | NVDA 輝達 | 新聞直接提及 | -0.45 | -26.42% | -31.80% | 150.57 | 228.38 | -34.07% | 同向 | N/A | N/A | N/A USD / N/A | N/A |
 
 關聯理由（前 3）：
-- MU：新聞直接提及「Micron、MU」，共 5 篇新聞命中。 同時符合主題標籤：AI memory, memory, HBM, HBM4。 方向判斷命中詞：falls, surges。
+- MU：新聞直接提及「Micron、MU、NAND」，共 6 篇新聞命中。 同時符合主題標籤：AI memory, memory, HBM, HBM4。 方向判斷命中詞：falls, surges。
   - 資料備註：未設定 ALPHAVANTAGE_API_KEY，跳過 Alpha Vantage 估值補充。；未設定 SEC_USER_AGENT，跳過 SEC EDGAR XBRL。
-- SNDK：新聞直接提及「SanDisk」，共 3 篇新聞命中。 同時符合主題標籤：NAND, SSD, flash memory, memory。 方向判斷命中詞：falls, surges。
+- SNDK：新聞直接提及「SanDisk、NAND」，共 4 篇新聞命中。 同時符合主題標籤：NAND, SSD, flash memory, memory。 方向判斷命中詞：falls, surges。
   - 資料備註：未設定 ALPHAVANTAGE_API_KEY，跳過 Alpha Vantage 估值補充。；company_universe.csv 未提供 CIK，無法抓取 SEC EDGAR XBRL。
 - NVDA：新聞直接提及「NVIDIA」，共 1 篇新聞命中。 同時符合主題標籤：HBM。 方向判斷命中詞：falls。
   - 資料備註：未設定 ALPHAVANTAGE_API_KEY，跳過 Alpha Vantage 估值補充。；未設定 SEC_USER_AGENT，跳過 SEC EDGAR XBRL。
@@ -126,16 +125,16 @@
 | INTC 英特爾 | 新聞直接提及 | 0.00 | -29.55% | +38.26% | 63.06 | 114.68 | -45.01% | 不適用 | N/A | N/A | N/A USD / N/A | N/A |
 | NVDA 輝達 | 新聞直接提及 | 0.00 | -26.42% | -31.80% | 150.57 | 228.38 | -34.07% | 不適用 | N/A | N/A | N/A USD / N/A | N/A |
 | AMD 超微 | 新聞直接提及 | 0.00 | +4.19% | N/A | 490.43 | 516.10 | -4.97% | 不適用 | N/A | N/A | N/A USD / N/A | N/A |
-| 2330 台積電 | 新聞直接提及 | 0.00 | +1.54% | +7.93% | 2,315.00 | 2,480.00 | -6.65% | 不適用 | 98.27 | 23.51 | 586.89B TWD / 59.71% | 2026-11-01 |
-| 2303 聯電 | 產業/供應鏈推估 | 0.00 | +3.38% | +6.64% | 94.70 | 164.50 | -42.43% | 不適用 | 6.80 | 13.72 | 25.20B TWD / 18.33% | 2026-11-01 |
+| 2330 台積電 | 新聞直接提及 | 0.00 | -0.88% | +3.67% | 2,260.00 | 2,480.00 | -8.87% | 不適用 | 98.27 | 23.56 | 586.89B TWD / 59.71% | 2026-11-01 |
+| 2303 聯電 | 產業/供應鏈推估 | 0.00 | -3.48% | +4.57% | 91.50 | 164.50 | -44.38% | 不適用 | 6.80 | 13.99 | 24.95B TWD / 17.50% | 2026-12-01 |
 | MU 美光 | 產業/供應鏈推估 | 0.00 | -20.61% | N/A | 761.10 | 971.00 | -21.62% | 不適用 | N/A | N/A | N/A USD / N/A | N/A |
-| SNDK SanDisk | 產業/供應鏈推估 | 0.00 | +12.57% | +37.37% | 101.12 | 291.88 | -65.36% | 不適用 | N/A | N/A | N/A USD / N/A | N/A |
+| SNDK SanDisk | 產業/供應鏈推估 | 0.00 | -6.67% | -19.45% | 94.39 | 291.88 | -67.66% | 不適用 | N/A | N/A | N/A USD / N/A | N/A |
 | AVGO 博通 | 產業/供應鏈推估 | 0.00 | +5.52% | -7.09% | 344.08 | 446.77 | -22.98% | 不適用 | N/A | N/A | N/A USD / N/A | N/A |
 
 關聯理由（前 3）：
-- INTC：新聞直接提及「Intel」，共 4 篇新聞命中。 同時符合主題標籤：CPU, server CPU, x86, foundry。
+- INTC：新聞直接提及「Intel」，共 3 篇新聞命中。 同時符合主題標籤：CPU, server CPU, x86, foundry。
   - 資料備註：未設定 ALPHAVANTAGE_API_KEY，跳過 Alpha Vantage 估值補充。；未設定 SEC_USER_AGENT，跳過 SEC EDGAR XBRL。
-- NVDA：新聞直接提及「NVIDIA」，共 2 篇新聞命中。 同時符合主題標籤：semiconductor, chip。
+- NVDA：新聞直接提及「NVIDIA、輝達」，共 3 篇新聞命中。 同時符合主題標籤：semiconductor, chip。
   - 資料備註：未設定 ALPHAVANTAGE_API_KEY，跳過 Alpha Vantage 估值補充。；未設定 SEC_USER_AGENT，跳過 SEC EDGAR XBRL。
 - AMD：新聞直接提及「AMD」，共 2 篇新聞命中。 同時符合主題標籤：semiconductor, chip。
   - 資料備註：未設定 ALPHAVANTAGE_API_KEY，跳過 Alpha Vantage 估值補充。；未設定 SEC_USER_AGENT，跳過 SEC EDGAR XBRL。
@@ -145,6 +144,28 @@
 - [AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing - 24/7 Wall St.](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNX2cyWHJ6akpQLUp5dGV6bEtXR0dmb3EwWmhJQ3VwaWNUTDdJOGVmZnZwa1FGZ3FrS1VEZk5rel9iYjFlcTRLeG80aHZsS01va1MxcC1xVnRiZGhmb1JVWG8yNU9HSjZkY1IwTUtkQzM4RTVNYlVUMWFtUG5XTmIwRTUtZFI5dzJvU2x6MHRrTnVfdlQ1QXlvaTFfMGJlMFU1VFJERHdaeWM0TVI5bWxjei13TUJQd2pKSk0wQVN2R3VMejVVbDNYSFNoQTdQX1JFNXc1T21yV2lNMkZHYkQybG03emE?oc=5) - https://news.google.com/rss/search?q=AMD%20Intel%20INTC%20stock%20AI%20chip%20earnings%20when%3A3d&hl=en-US&gl=US&ceid=US:en Thu, 03 Dec 2026 16:05:00 GMT
 - [Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines - Yahoo Finance](https://news.google.com/rss/articles/CBMilAFBVV95cUxPeUw5NlpfT0dLOVpvZ3hUeE5JMjdELVQxb2FLREllTXJCWDFYVTdoWFNPcUNJbnR1d1g5QUU3T0ZjOVI4Z2xMV0J6ZFN2d0o2dW1jMjl5c2RTNF8tVlgwN0tfaDZWbmRpTlNSQzhJZ2ZodEh5bGNlRHltSEtqcUZJb1RYakxVX3U0dlhHU2JOVjlUakRx?oc=5) - https://news.google.com/rss/search?q=AMD%20Intel%20INTC%20stock%20AI%20chip%20earnings%20when%3A3d&hl=en-US&gl=US&ceid=US:en Wed, 02 Dec 2026 15:48:58 GMT
 - [Taiwan Semiconductor Is Up 24% This Year but It's Lagging Behind Intel and AMD. Could TSM Stock Catch Up and Hit $500 in 2027? - 24/7 Wall St.](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNU1ZIRE9wN0tfTHA1S0hZeHpHeXBhREdnU080Qll0a2RfZFlfVG1LcE45Y0tsdDM3Uy1uTTh2Q0ZrdjZRbS01U3JTSEQ4UEVLMGg2YU9Zbk80bUhWalM3aTJWVHpGV1hZMVc1anFuQVpyR0hkMGZNRTROUGNxQ0JERFZLQTFYS3BTOG4ycnV6emVoQ1JkdXhWYjZTbHZfRGZWcUNvOVAyX2lFc1FGMnNKWGlkT2tOTl9UaHNhREhWbFJ3aUlsVDYybElRdzV2cWFoZmV2WmN3VzRhMlBGSHgwUDZ0eXZDbjEtdHlaRzc1MkZibDFvVmc5eA?oc=5) - https://news.google.com/rss/search?q=AMD%20Intel%20INTC%20stock%20AI%20chip%20earnings%20when%3A3d&hl=en-US&gl=US&ceid=US:en Wed, 02 Dec 2026 18:05:00 GMT
+
+## 散熱與液冷供應鏈
+
+摘要：散熱與液冷供應鏈 相關新聞集中在：輝達攜手SpaceX！法人點名2散熱廠搶太空水冷商機：目標價最高4000元 - 三立新聞；散熱股下一站是太空！奇鋐、雙鴻、富世達齊飆法人點名2大廠迎太空水冷商機：獲利還沒算進去- 上市櫃 - 旺得富理財網；奇鋐水冷生意做到太空！股價飆逾6%　本土投顧喊4000元 - ETtoday財經雲
+
+### 相關公司
+
+| 公司 | 關聯 | 方向性信心 | 3日 | 5日 | 現價 | 歷高 | 距高點 | 驗證 | EPS | PER | 營收 / YoY | 日期 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- | --- |
+| 3017 奇鋐 | 新聞直接提及 | 0.00 | -1.55% | +1.78% | 2,855.00 | 3,435.00 | -16.89% | 不適用 | 90.78 | 33.66 | 22.10B TWD / 34.35% | 2026-11-01 |
+| NVDA 輝達 | 新聞直接提及 | 0.00 | -26.42% | -31.80% | 150.57 | 228.38 | -34.07% | 不適用 | N/A | N/A | N/A USD / N/A | N/A |
+
+關聯理由（前 3）：
+- 3017：新聞直接提及「散熱、奇鋐」，共 4 篇新聞命中。 同時符合主題標籤：thermal。
+- NVDA：新聞直接提及「輝達」，共 1 篇新聞命中。
+  - 資料備註：未設定 ALPHAVANTAGE_API_KEY，跳過 Alpha Vantage 估值補充。；未設定 SEC_USER_AGENT，跳過 SEC EDGAR XBRL。
+
+### 主要來源
+
+- [輝達攜手SpaceX！法人點名2散熱廠搶太空水冷商機：目標價最高4000元 - 三立新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iMm5haVRwcm10UVo0bkpCSENMMTJfXy1nZUdSNTlrVjFraTBXSldTbzE2OUlTU1ZiQUc1VThpNHBVMlZ1Qk02WmRVbw?oc=5) - https://news.google.com/rss/search?q=%E5%A5%87%E9%8B%90%20%E8%BC%9D%E9%81%94%20%E6%95%A3%E7%86%B1%20Rubin%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 19:36:42 GMT
+- [散熱股下一站是太空！奇鋐、雙鴻、富世達齊飆法人點名2大廠迎太空水冷商機：獲利還沒算進去- 上市櫃 - 旺得富理財網](https://news.google.com/rss/articles/CBMiakFVX3lxTE1aRlhpakJac3pkdUt6dFVEZ2pKYXJ6SGRBbXE5Vm9hWC11a3FoblpfQnpRRFhOZ2tKc0ZJODl2R1dmS05ZMm83QTU4WkJwRTYyOEdBb2xZTmdoOWlzSmRnQ0dDVkUxZWV6YUE?oc=5) - https://news.google.com/rss/search?q=%E5%A5%87%E9%8B%90%20%E8%BC%9D%E9%81%94%20%E6%95%A3%E7%86%B1%20Rubin%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 04:17:52 GMT
+- [奇鋐水冷生意做到太空！股價飆逾6%　本土投顧喊4000元 - ETtoday財經雲](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IX3VTaVdNajVMRl9hXzBPUlpXNUlGWjBiMkpxZ0kyeVVKeGJQelkxTXFjcHFPY0trbmZNWEpQTE1EN1ZVcFFmQUV3V2pLaW0zSHfSAVBBVV95cUxONFhmWVR6blY5cDlfNGJNVzNEYzdfdmw3RTJVOTZ3WTJRYUNxOVcxQ3V5LUZLM0JVYmFTMnlvSk5LbnVqNUJ4dGhCV0hzd19KTg?oc=5) - https://news.google.com/rss/search?q=%E5%A5%87%E9%8B%90%20%E8%BC%9D%E9%81%94%20%E6%95%A3%E7%86%B1%20Rubin%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 01:22:00 GMT
 
 ## 新興題材：TradingKey
 
@@ -164,101 +185,78 @@
 
 - [Intel's Custom Chip Business Tops a $5 Billion Run Rate, but INTC Stalls Below $63.19 - TradingKey](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNN0JnWUxXdFJqazc3dHJweVprSFVVUzV2UnNBbEFXV3c2Q1RjMzB6QXBWXzZ0ajgyb1hDb0tlemNKdjB5ckFaNVhnRG9RX05CWmg1QnhxTnBoR3ZZaUEwWVhPbVFPcG5oSUxOeGViV3FrYkYtdmsxUEZVLWlDbGFrQzJMRXJ6ZHExMGxKR3QzR2pTZW42NDJXTnlkX0JsZ204VkFBU01MWnZXeHMwU25UbmtpazQ1S2hvb1EwRkxkN1VJS1hxQTZOT2xuV2dTU1ByWHJsTDE5amZWdTBkZjR3bU54YjhkTnI4dmVOYXM0YXk?oc=5) - https://news.google.com/rss/search?q=AMD%20Intel%20INTC%20stock%20AI%20chip%20earnings%20when%3A3d&hl=en-US&gl=US&ceid=US:en Thu, 03 Dec 2026 12:02:42 GMT
 
-## AI 伺服器與資料中心
+## 新興題材：法人點名2散熱
 
-摘要：AI 伺服器與資料中心 相關新聞集中在：台股收盤／漲791點收42,043點 台積電漲0.21%收2,315元 | AI 人機協作 | 證券 - 經濟日報；Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs - TradingView；AI 規模化部署不只需要算力，「存力」也成企業投資重點 - TechNews 科技新報
-
-### 相關公司
-
-| 公司 | 關聯 | 方向性信心 | 3日 | 5日 | 現價 | 歷高 | 距高點 | 驗證 | EPS | PER | 營收 / YoY | 日期 |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- | --- |
-| INTC 英特爾 | 新聞直接提及 | +0.27 | -29.55% | +38.26% | 63.06 | 114.68 | -45.01% | 背離 | N/A | N/A | N/A USD / N/A | N/A |
-| 2330 台積電 | 新聞直接提及 | +0.53 | +1.54% | +7.93% | 2,315.00 | 2,480.00 | -6.65% | 同向 | 98.27 | 23.51 | 586.89B TWD / 59.71% | 2026-11-01 |
-| NVDA 輝達 | 產業/供應鏈推估 | +0.03 | -26.42% | -31.80% | 150.57 | 228.38 | -34.07% | 背離 | N/A | N/A | N/A USD / N/A | N/A |
-| AMD 超微 | 產業/供應鏈推估 | +0.06 | +4.19% | N/A | 490.43 | 516.10 | -4.97% | 同向 | N/A | N/A | N/A USD / N/A | N/A |
-| MSFT 微軟 | 產業/供應鏈推估 | +0.02 | -7.92% | +18.94% | 467.11 | 507.29 | -7.92% | 背離 | N/A | N/A | N/A USD / N/A | N/A |
-| AVGO 博通 | 產業/供應鏈推估 | +0.04 | +5.52% | -7.09% | 344.08 | 446.77 | -22.98% | 同向 | N/A | N/A | N/A USD / N/A | N/A |
-| 3711 日月光投控 | 產業/供應鏈推估 | +0.04 | +4.44% | +15.07% | 588.00 | 703.00 | -16.36% | 同向 | 17.55 | 32.38 | 88.62B TWD / 47.13% | 2026-11-01 |
-| 2454 聯發科 | 產業/供應鏈推估 | +0.03 | 0.00% | +7.83% | 3,995.00 | 4,920.00 | -18.80% | 未明確 | 62.35 | 63.13 | 55.03B TWD / 5.77% | 2026-11-01 |
-
-關聯理由（前 3）：
-- INTC：新聞直接提及「Intel」，共 1 篇新聞命中。 同時符合主題標籤：AI, CPU, server CPU, x86。 方向判斷命中詞：受惠。
-  - 資料備註：未設定 ALPHAVANTAGE_API_KEY，跳過 Alpha Vantage 估值補充。；未設定 SEC_USER_AGENT，跳過 SEC EDGAR XBRL。
-- 2330：新聞直接提及「台積電」，共 1 篇新聞命中。 同時符合主題標籤：AI, advanced packaging, CoWoS, AI server。 方向判斷命中詞：受惠。
-- NVDA：產業/供應鏈推估：公司標籤符合「AI 伺服器與資料中心」關鍵字 AI, artificial intelligence, GPU, datacenter；其中 5 篇新聞出現相關標籤。 方向判斷命中詞：受惠。
-  - 資料備註：未設定 ALPHAVANTAGE_API_KEY，跳過 Alpha Vantage 估值補充。；未設定 SEC_USER_AGENT，跳過 SEC EDGAR XBRL。
-
-### 主要來源
-
-- [台股收盤／漲791點收42,043點 台積電漲0.21%收2,315元 | AI 人機協作 | 證券 - 經濟日報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hektHaGE4S2xnM3dQTm1PT2ZWT2hCWHp2OUNtd19ZMkxyY1U3aGRsaVlBZmJEWGNsMnp0UWFpMlZfcDNWRUdJNko1b2Y4RExFVVllQUJEZjRlYjg?oc=5) - https://news.google.com/rss/search?q=site%3Amoney.udn.com%20%E8%AD%89%E5%88%B8%20OR%20%E5%8F%B0%E8%82%A1%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Wed, 02 Dec 2026 15:00:00 GMT
-- [Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs - TradingView](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV3pKMFpKdzlkV2s2ZnpWWTRmN3dfR1lUZVBjOHdmcXBxT2ZzWXJnQmM4STh3QW0zelVtVURyZzNUZTFQeTk3UUl5VmRLNlk2bF85Zkg0Q3RiWnlTOEJGUE56RG9ZU3lBamlLUnRfMGlRYlc3UW50MWxYRE00N0FUdUJVSzg5bVFOX1Q2RjFDWS15aHlla2VMRE9Od1lEdEhxelNIZ2lwSEJudXRlSFhJWmtsTGtJa1BpcWdwZ0FHMmt2blZ1NVVsY3EtX0ZhUFliLVVueXVsS3dsSjM3VDNhb0VyQS1FT3BRU3lJRnV3cUJrdXlRc3BJ?oc=5) - https://news.google.com/rss/search?q=AMD%20Intel%20INTC%20stock%20AI%20chip%20earnings%20when%3A3d&hl=en-US&gl=US&ceid=US:en Wed, 02 Dec 2026 05:12:00 GMT
-- [AI 規模化部署不只需要算力，「存力」也成企業投資重點 - TechNews 科技新報](https://news.google.com/rss/articles/CBMieEFVX3lxTE1zMWpwdElmTVBjZUR6YjVpSXNadVh4YV9RdlM2cVhndXpGNE0ya0tSSzE1LVBNQ212YUxkOHl2SHo0aTJuNkdCQjNLNlJERWlsdjl3Z0FibDVweGg1VXBvdDJRTWR1dkpScncyZUV4ZG5fYWVJN2hkRQ?oc=5) - https://news.google.com/rss/search?q=site%3Atechnews.tw%20%E5%8D%8A%E5%B0%8E%E9%AB%94%20OR%20AI%20OR%20%E6%99%B6%E7%89%87%20OR%20%E5%85%88%E9%80%B2%E5%B0%81%E8%A3%9D%20when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 09:27:33 GMT
-
-## 散熱與液冷供應鏈
-
-摘要：散熱與液冷供應鏈 相關新聞集中在：輝達Rubin Ultra快接頭用量倍增，富世達、奇鋐液冷供應鏈受惠｜產業熱話｜豐雲學堂2026 年 12 月 - 永豐金證券；輝達攜手SpaceX！法人點名2散熱廠搶太空水冷商機：目標價最高4000元 - 三立新聞；散熱股下一站是太空！奇鋐、雙鴻、富世達齊飆法人點名2大廠迎太空水冷商機：獲利還沒算進去- 上市櫃 - 旺得富理財網
+摘要：新興題材：法人點名2散熱 相關新聞集中在：輝達攜手SpaceX！法人點名2散熱廠搶太空水冷商機：目標價最高4000元 - 三立新聞
 
 ### 相關公司
 
 | 公司 | 關聯 | 方向性信心 | 3日 | 5日 | 現價 | 歷高 | 距高點 | 驗證 | EPS | PER | 營收 / YoY | 日期 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- | --- |
-| 3017 奇鋐 | 新聞直接提及 | +0.43 | +0.83% | +8.94% | 3,045.00 | 3,435.00 | -11.35% | 未明確 | 90.78 | 31.28 | 22.10B TWD / 34.35% | 2026-11-01 |
-| NVDA 輝達 | 新聞直接提及 | +0.24 | -26.42% | -31.80% | 150.57 | 228.38 | -34.07% | 背離 | N/A | N/A | N/A USD / N/A | N/A |
+| NVDA 輝達 | 新聞直接提及 | 0.00 | -26.42% | -31.80% | 150.57 | 228.38 | -34.07% | 不適用 | N/A | N/A | N/A USD / N/A | N/A |
+| 3017 奇鋐 | 新聞直接提及 | 0.00 | -1.55% | +1.78% | 2,855.00 | 3,435.00 | -16.89% | 不適用 | 90.78 | 33.66 | 22.10B TWD / 34.35% | 2026-11-01 |
 
 關聯理由（前 3）：
-- 3017：新聞直接提及「奇鋐、散熱」，共 3 篇新聞命中。 同時符合主題標籤：thermal。 方向判斷命中詞：受惠。
-- NVDA：新聞直接提及「輝達」，共 2 篇新聞命中。 方向判斷命中詞：受惠。
+- NVDA：新聞直接提及「輝達」，共 1 篇新聞命中。
   - 資料備註：未設定 ALPHAVANTAGE_API_KEY，跳過 Alpha Vantage 估值補充。；未設定 SEC_USER_AGENT，跳過 SEC EDGAR XBRL。
+- 3017：新聞直接提及「散熱」，共 1 篇新聞命中。
 
 ### 主要來源
 
-- [輝達Rubin Ultra快接頭用量倍增，富世達、奇鋐液冷供應鏈受惠｜產業熱話｜豐雲學堂2026 年 12 月 - 永豐金證券](https://news.google.com/rss/articles/CBMiuwNBVV95cUxNdDBEZzlyUW5FN1o4NHJ2cEw0bG1RbUdidHRvLXFEZGsxUzl2T0Z5M1dVdUw5YnR2UU9UQ2d3eUFXYmNKM29MX0gwREhpdmM3VUxCdVFkbWtRWm1JQkpBakpxanVDd2lZOE1GUkdTVjdaSGh5cTRIZWNuTU5HZjZUclNzTFpSZ3Y2dHR1c2tydjVrc0JBYm1FVGwyRlZ0X2R2cWwxRWJtbVAzanFaR3hIbVp3OXAxOXY1VzJ5cTc5RTB1djBuQ3ozd2Z5akRrazk0RFpGMVVJcDhjRHB6TUtwNFdWQzZXcnVrZHRnRVcxbno0QzA4dkZNODlQZUhKNFZkOEh0V3FFZ2JRUC02WkZ3a0pMZnlScS1OOXlEOXh3QjJMSGt5WUZmc0pCY1JRVVNCRko1aXB5Zzh5QzNEQ3lVUGZmU3VVc0VsR1l4eHZ1dE9taTN3UnRiRXFnUGh5QXZrWTF0ZUQ4NXJ3SmxLeS1vR3F4U2llckQ0U05XOS1mazZwWWtUeGVVcTVhdzJjM2VneGNfOWpBdVFZR3ZoRGVuTmZMeVZWZVp6Uk1VMHJManRpQTMxUXBjOVZpcw?oc=5) - https://news.google.com/rss/search?q=%E5%A5%87%E9%8B%90%20%E8%BC%9D%E9%81%94%20%E6%95%A3%E7%86%B1%20Rubin%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Wed, 02 Dec 2026 16:27:53 GMT
 - [輝達攜手SpaceX！法人點名2散熱廠搶太空水冷商機：目標價最高4000元 - 三立新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iMm5haVRwcm10UVo0bkpCSENMMTJfXy1nZUdSNTlrVjFraTBXSldTbzE2OUlTU1ZiQUc1VThpNHBVMlZ1Qk02WmRVbw?oc=5) - https://news.google.com/rss/search?q=%E5%A5%87%E9%8B%90%20%E8%BC%9D%E9%81%94%20%E6%95%A3%E7%86%B1%20Rubin%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 19:36:42 GMT
-- [散熱股下一站是太空！奇鋐、雙鴻、富世達齊飆法人點名2大廠迎太空水冷商機：獲利還沒算進去- 上市櫃 - 旺得富理財網](https://news.google.com/rss/articles/CBMiakFVX3lxTE1aRlhpakJac3pkdUt6dFVEZ2pKYXJ6SGRBbXE5Vm9hWC11a3FoblpfQnpRRFhOZ2tKc0ZJODl2R1dmS05ZMm83QTU4WkJwRTYyOEdBb2xZTmdoOWlzSmRnQ0dDVkUxZWV6YUE?oc=5) - https://news.google.com/rss/search?q=%E5%A5%87%E9%8B%90%20%E8%BC%9D%E9%81%94%20%E6%95%A3%E7%86%B1%20Rubin%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 04:17:52 GMT
-
-## 關稅與供應鏈轉移
-
-摘要：關稅與供應鏈轉移 相關新聞集中在：輝達Rubin Ultra快接頭用量倍增，富世達、奇鋐液冷供應鏈受惠｜產業熱話｜豐雲學堂2026 年 12 月 - 永豐金證券；整理包／黃仁勳概念股笑了！輝達季度財報超預期 完整台廠供應鏈名單、潛在受惠股一次看 - 經濟日報；東協財經／台灣印度直航台商布局轉型從iPhone代工走向半導體供應鏈| 產經 - 中央社 CNA
-
-### 相關公司
-
-| 公司 | 關聯 | 方向性信心 | 3日 | 5日 | 現價 | 歷高 | 距高點 | 驗證 | EPS | PER | 營收 / YoY | 日期 |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- | --- |
-| NVDA 輝達 | 新聞直接提及 | +0.24 | -26.42% | -31.80% | 150.57 | 228.38 | -34.07% | 背離 | N/A | N/A | N/A USD / N/A | N/A |
-| 3017 奇鋐 | 新聞直接提及 | +0.32 | +0.83% | +8.94% | 3,045.00 | 3,435.00 | -11.35% | 未明確 | 90.78 | 31.28 | 22.10B TWD / 34.35% | 2026-11-01 |
-| AAPL 蘋果 | 產業/供應鏈推估 | 0.00 | +9.47% | +31.29% | 346.85 | 354.00 | -2.02% | 不適用 | N/A | N/A | N/A USD / N/A | N/A |
-| 2317 鴻海 | 產業/供應鏈推估 | 0.00 | +0.22% | +5.31% | 228.00 | 289.00 | -21.11% | 不適用 | 16.57 | 13.55 | 1305.32B TWD / 45.73% | 2026-11-01 |
-
-關聯理由（前 3）：
-- NVDA：新聞直接提及「輝達」，共 2 篇新聞命中。 方向判斷命中詞：受惠。
-  - 資料備註：未設定 ALPHAVANTAGE_API_KEY，跳過 Alpha Vantage 估值補充。；未設定 SEC_USER_AGENT，跳過 SEC EDGAR XBRL。
-- 3017：新聞直接提及「奇鋐」，共 1 篇新聞命中。 方向判斷命中詞：受惠。
-- AAPL：產業/供應鏈推估：公司標籤符合「關稅與供應鏈轉移」關鍵字 tariff, supply chain；其中 0 篇新聞出現相關標籤。
-  - 資料備註：未設定 ALPHAVANTAGE_API_KEY，跳過 Alpha Vantage 估值補充。；未設定 SEC_USER_AGENT，跳過 SEC EDGAR XBRL。
-
-### 主要來源
-
-- [輝達Rubin Ultra快接頭用量倍增，富世達、奇鋐液冷供應鏈受惠｜產業熱話｜豐雲學堂2026 年 12 月 - 永豐金證券](https://news.google.com/rss/articles/CBMiuwNBVV95cUxNdDBEZzlyUW5FN1o4NHJ2cEw0bG1RbUdidHRvLXFEZGsxUzl2T0Z5M1dVdUw5YnR2UU9UQ2d3eUFXYmNKM29MX0gwREhpdmM3VUxCdVFkbWtRWm1JQkpBakpxanVDd2lZOE1GUkdTVjdaSGh5cTRIZWNuTU5HZjZUclNzTFpSZ3Y2dHR1c2tydjVrc0JBYm1FVGwyRlZ0X2R2cWwxRWJtbVAzanFaR3hIbVp3OXAxOXY1VzJ5cTc5RTB1djBuQ3ozd2Z5akRrazk0RFpGMVVJcDhjRHB6TUtwNFdWQzZXcnVrZHRnRVcxbno0QzA4dkZNODlQZUhKNFZkOEh0V3FFZ2JRUC02WkZ3a0pMZnlScS1OOXlEOXh3QjJMSGt5WUZmc0pCY1JRVVNCRko1aXB5Zzh5QzNEQ3lVUGZmU3VVc0VsR1l4eHZ1dE9taTN3UnRiRXFnUGh5QXZrWTF0ZUQ4NXJ3SmxLeS1vR3F4U2llckQ0U05XOS1mazZwWWtUeGVVcTVhdzJjM2VneGNfOWpBdVFZR3ZoRGVuTmZMeVZWZVp6Uk1VMHJManRpQTMxUXBjOVZpcw?oc=5) - https://news.google.com/rss/search?q=%E5%A5%87%E9%8B%90%20%E8%BC%9D%E9%81%94%20%E6%95%A3%E7%86%B1%20Rubin%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Wed, 02 Dec 2026 16:27:53 GMT
-- [整理包／黃仁勳概念股笑了！輝達季度財報超預期 完整台廠供應鏈名單、潛在受惠股一次看 - 經濟日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQUlViSHpPeDVlY29yaHFNNE5NcVlUQnE3ZThTcXRGNHgxYTVPOVVTRDlaTDV6Zml5WEwxVHNSeGFDcnVHUHhRSW15SzNpU0dYVDU3dThWNEVCbkZI?oc=5) - https://news.google.com/rss/search?q=%E5%A5%87%E9%8B%90%20%E8%BC%9D%E9%81%94%20%E6%95%A3%E7%86%B1%20Rubin%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Wed, 02 Dec 2026 08:00:00 GMT
-- [東協財經／台灣印度直航台商布局轉型從iPhone代工走向半導體供應鏈| 產經 - 中央社 CNA](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3YlNsY2ZfalZud0pETXBWaUk2SzNOMWVnLW43dW52VzF4Qjg4WjY5OHgyMXBnd0NqTGdmeTRWLThQMFRKVmtXREZSeHRWbW80TnNHcmU3MmU5TTRIemc?oc=5) - https://news.google.com/rss/search?q=site%3Acna.com.tw%20%E8%B2%A1%E7%B6%93%20OR%20%E8%AD%89%E5%88%B8%20OR%20%E5%8F%B0%E8%82%A1%20OR%20%E5%8D%8A%E5%B0%8E%E9%AB%94%20when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 13:36:00 GMT
 
 ## 綜合市場情緒
 
-摘要：綜合市場情緒 相關新聞集中在：內外資掃貨508億 台股站上42,000點 後市盯三指標 | 市場焦點 | 證券 - 經濟日報；定期定額熱門股！台股主動式基金 贏家出列 - 經濟日報；台股反攻42,000點 主動式 ETF 績效超車大盤 - 經濟日報
+摘要：綜合市場情緒 相關新聞集中在：台股大怒神玩不膩？翻黑震盪逾1,300點 賣壓究竟從哪裡來？ | 市場焦點 | 證券 - 經濟日報；外資一夕變臉！反手提款412億元 台股重挫千點丟5日線 - 經濟日報；三大法人賣超台股411.47億元 - 經濟日報
 
 ### 相關公司
 
-目前沒有足夠依據推估相關公司。
+| 公司 | 關聯 | 方向性信心 | 3日 | 5日 | 現價 | 歷高 | 距高點 | 驗證 | EPS | PER | 營收 / YoY | 日期 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- | --- |
+| 2330 台積電 | 新聞直接提及 | -0.37 | -0.88% | +3.67% | 2,260.00 | 2,480.00 | -8.87% | 未明確 | 98.27 | 23.56 | 586.89B TWD / 59.71% | 2026-11-01 |
+
+關聯理由（前 3）：
+- 2330：新聞直接提及「台積電」，共 2 篇新聞命中。
 
 ### 主要來源
 
-- [內外資掃貨508億 台股站上42,000點 後市盯三指標 | 市場焦點 | 證券 - 經濟日報](https://news.google.com/rss/articles/CBMieEFVX3lxTE5obWQxeGFjeVN3bFhYbDN0VllDcFRYRW5JS3N1Y1NUX0VtSFdHVUxvRzVDdnFRNi1TU2NtdnlfM2c3VFE0LXdISVZKOWR3Q09vVkZZUVdqNThfdWZTRkpvTDJ0bHNndGRDd2h3dXc3NmxBa1puNzB6Sw?oc=5) - https://news.google.com/rss/search?q=site%3Amoney.udn.com%20%E8%AD%89%E5%88%B8%20OR%20%E5%8F%B0%E8%82%A1%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 19:45:34 GMT
-- [定期定額熱門股！台股主動式基金 贏家出列 - 經濟日報](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNURRMVVLR3oyaXZJMnI0UTE0WUJIU3ZJb1dkaTNfR1ZSdHZWcnBKZ0tTVHp4ZjFqYXhCbzN6TjlyejI2cl9CTUE0aURSQXp3QW1wam5ldDdpb1NnSFoxMnctNEVvRTgtR093OXcyd1l4dDZuUG13SFcyT01VdVlKMdIBX0FVX3lxTE1DSkVLaXFTa0x1d3lkZF94WlljZnZjaWtLQmFKdk13NGJJUlNwbUktRWFOSkFFS3hKd1pLVElFVHhCQjBDQmZMclJrMmZEWTRkWHBRVTg2alZ3RjYzN280?oc=5) - https://news.google.com/rss/search?q=site%3Amoney.udn.com%20%E8%AD%89%E5%88%B8%20OR%20%E5%8F%B0%E8%82%A1%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 17:18:10 GMT
-- [台股反攻42,000點 主動式 ETF 績效超車大盤 - 經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTE56X2VmbFRFU1hMSUVZNEtOTXFXSXZuNVFnNDJkWC1CSjdMY0huNndEeFg4dkl2NGJka3lsdEg5TFRFdi10ZHdsbnY5dFRrRVRMUE43T28teWhpZ9IBX0FVX3lxTE96VFpXdlFCdE5YLWNaY0hDQ1c0ellLVUt5SDY1VnIzTHV4dlRYRVFZbWZEajh1RzJOWWJzdnBBRWl4dkNwVjJfUWRLc1BLcHZGcGpQZlJNRjk0NmoycGgw?oc=5) - https://news.google.com/rss/search?q=site%3Amoney.udn.com%20%E8%AD%89%E5%88%B8%20OR%20%E5%8F%B0%E8%82%A1%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 16:50:48 GMT
+- [台股大怒神玩不膩？翻黑震盪逾1,300點 賣壓究竟從哪裡來？ | 市場焦點 | 證券 - 經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhdVRLanJvamttWUg4cFBMTHBjYVV3TjQxbGhacTFScHZyUzRiSW1iWDFVRnRHSFBaal9BUjVBVVpwSzM2c2U4Zlg4OEl1WUlYQkVrSVdvWUhRUQ?oc=5) - https://news.google.com/rss/search?q=site%3Amoney.udn.com%20%E8%AD%89%E5%88%B8%20OR%20%E5%8F%B0%E8%82%A1%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 08:00:00 GMT
+- [外資一夕變臉！反手提款412億元 台股重挫千點丟5日線 - 經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GYXNYcmJxTjl1QTJyaVRCaER4ajhBbzFraGktQk1ja2FycFlVT1FCTUhoYXlaSDNmbmtZTlBoT1UxRUxzR2ttMXBFYjl4MmN1Y0w0VlJVY0oyd9IBX0FVX3lxTFBobzJDSUF2X1I4VWpVSGVQaEQ2SWpZbVVwczVUSDBweEVwYjduLWotZnAxME0wbjdPTGxWRzRKbXlTcUs2ODAtUnFiYWZSNEEzQ2hZUldyUnlzLUZmMFZN?oc=5) - https://news.google.com/rss/search?q=site%3Amoney.udn.com%20%E8%AD%89%E5%88%B8%20OR%20%E5%8F%B0%E8%82%A1%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 08:00:00 GMT
+- [三大法人賣超台股411.47億元 - 經濟日報](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUzhtTjg0RkhjajZMNjFKV1liZ2ZLUzRGaEI3NEVSYVlOb1FRSGZuQ2dJVmppaWlVaktHTlBreEdHbE9PY3duOGVBWWdmTlV4ckFtV1BwTE1vcVBXOTNYdkJMUXplZWRFWmcxOTBoalEwYnJ4eVJERzFQX3dXOG1OZ9IBX0FVX3lxTE9XMTZlYjFpLTBMb01MVURuVGZwdDNhTjZ5ZFBRWk5FZjN3R1JGdXRDaVVhcUxQR2JEa042NXlnRWlRQWFuYmMyTmZLcDV2QVl4UE4wQjZLeGhMRk1NNzZJ?oc=5) - https://news.google.com/rss/search?q=site%3Amoney.udn.com%20%E8%AD%89%E5%88%B8%20OR%20%E5%8F%B0%E8%82%A1%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Fri, 04 Dec 2026 07:21:39 GMT
+
+## AI 伺服器與資料中心
+
+摘要：AI 伺服器與資料中心 相關新聞集中在：台股收盤／跌1079點收40,963點跌幅2.56% 台積電跌2.37% | AI 人機協作 | 證券 - 經濟日報；Plot Twist: Tesla Weighs Intel to Make Its AI Chips as Musk’s Terafab Slips - TIKR.com；台灣 GDP 成長率上看 13.28%，AI 紅利為何未必人人有感？ - TechNews 科技新報
+
+### 相關公司
+
+| 公司 | 關聯 | 方向性信心 | 3日 | 5日 | 現價 | 歷高 | 距高點 | 驗證 | EPS | PER | 營收 / YoY | 日期 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- | --- |
+| NVDA 輝達 | 新聞直接提及 | +0.27 | -26.42% | -31.80% | 150.57 | 228.38 | -34.07% | 背離 | N/A | N/A | N/A USD / N/A | N/A |
+| INTC 英特爾 | 新聞直接提及 | +0.27 | -29.55% | +38.26% | 63.06 | 114.68 | -45.01% | 背離 | N/A | N/A | N/A USD / N/A | N/A |
+| 2330 台積電 | 新聞直接提及 | +0.40 | -0.88% | +3.67% | 2,260.00 | 2,480.00 | -8.87% | 未明確 | 98.27 | 23.56 | 586.89B TWD / 59.71% | 2026-11-01 |
+| TSLA 特斯拉 | 新聞直接提及 | +0.42 | +6.24% | +15.44% | 424.76 | 456.56 | -6.97% | 同向 | N/A | N/A | N/A USD / N/A | N/A |
+| AMD 超微 | 產業/供應鏈推估 | +0.06 | +4.19% | N/A | 490.43 | 516.10 | -4.97% | 同向 | N/A | N/A | N/A USD / N/A | N/A |
+| MSFT 微軟 | 產業/供應鏈推估 | +0.02 | -7.92% | +18.94% | 467.11 | 507.29 | -7.92% | 背離 | N/A | N/A | N/A USD / N/A | N/A |
+| AVGO 博通 | 產業/供應鏈推估 | +0.04 | +5.52% | -7.09% | 344.08 | 446.77 | -22.98% | 同向 | N/A | N/A | N/A USD / N/A | N/A |
+| 3711 日月光投控 | 產業/供應鏈推估 | +0.04 | +1.40% | +12.65% | 579.00 | 703.00 | -17.64% | 同向 | 17.55 | 33.75 | 88.62B TWD / 47.13% | 2026-11-01 |
+
+關聯理由（前 3）：
+- NVDA：新聞直接提及「輝達」，共 1 篇新聞命中。 同時符合主題標籤：AI, artificial intelligence, GPU, datacenter。 方向判斷命中詞：成長。
+  - 資料備註：未設定 ALPHAVANTAGE_API_KEY，跳過 Alpha Vantage 估值補充。；未設定 SEC_USER_AGENT，跳過 SEC EDGAR XBRL。
+- INTC：新聞直接提及「Intel」，共 1 篇新聞命中。 同時符合主題標籤：AI, CPU, server CPU, x86。 方向判斷命中詞：成長。
+  - 資料備註：未設定 ALPHAVANTAGE_API_KEY，跳過 Alpha Vantage 估值補充。；未設定 SEC_USER_AGENT，跳過 SEC EDGAR XBRL。
+- 2330：新聞直接提及「台積電」，共 1 篇新聞命中。 同時符合主題標籤：AI, advanced packaging, CoWoS, AI server。 方向判斷命中詞：成長。
+
+### 主要來源
+
+- [台股收盤／跌1079點收40,963點跌幅2.56% 台積電跌2.37% | AI 人機協作 | 證券 - 經濟日報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QMXdDUjJOQXQ1TE9ZV1E3b3VTTW8tSVJBaGlUeUhLY3pnbWJtSUJJSWxTTVcwRXRBYWtpWHlVVXc1UW5YcTlaLUZFZ2xBZGhCbWNVbE5EZzgyelU?oc=5) - https://news.google.com/rss/search?q=site%3Amoney.udn.com%20%E8%AD%89%E5%88%B8%20OR%20%E5%8F%B0%E8%82%A1%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 15:00:00 GMT
+- [Plot Twist: Tesla Weighs Intel to Make Its AI Chips as Musk’s Terafab Slips - TIKR.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUW4tTFlITHd5X3NqdktNTVg3QjVGS0E1bUtJRENRcnhsdllfU185OHpINkVZUGR4TlM4QnNIOHBuaS1SQVRSTVpwRGlCeHZ3eTdRYjN1eDFkTG5HM3JEZXNPV3ZtQldhcVZTVGViRXdQbE9IeXU5OEFmeDhtT1BBYmdUNWVYQnAtNjM3MVVSRm9hUjZWNU4xX3dzRGg5QUxVVldhVVFQWm1GeVBGLXRUMkNB?oc=5) - https://news.google.com/rss/search?q=AMD%20Intel%20INTC%20stock%20AI%20chip%20earnings%20when%3A3d&hl=en-US&gl=US&ceid=US:en Wed, 02 Dec 2026 23:40:50 GMT
+- [台灣 GDP 成長率上看 13.28%，AI 紅利為何未必人人有感？ - TechNews 科技新報](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdFg5Tl9DejZwbkdmY2gxM3N1eGFhMHVUZ0RfRG9EdW1MVlJFSm5veFFzQ0VkWmRkNnMtR1R0VDRKczM0Q3Y3dU1xRGVHUnJzTk9UQUpxVkNqbkpVaUhKeWlzdkJRRzRwUU5oUmdLUWZFejhWUVNWUVhwQWhscjhVNGFtbFVscVFCM3p2VHR1YVVEb21WTWprTDFJVkU?oc=5) - https://news.google.com/rss/search?q=site%3Atechnews.tw%20%E5%8D%8A%E5%B0%8E%E9%AB%94%20OR%20AI%20OR%20%E6%99%B6%E7%89%87%20OR%20%E5%85%88%E9%80%B2%E5%B0%81%E8%A3%9D%20when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Fri, 04 Dec 2026 00:03:11 GMT
 
 ## 新興題材：MoneyDJ
 
-摘要：新興題材：MoneyDJ 相關新聞集中在：統一投顧：台股2027先蹲後跳，上看5萬4千點 - 台股 - 新聞 - MoneyDJ；《台股盤後》開低走高 量縮收漲791點/重返42K - MoneyDJ；年底震盪加劇 凱基看好明年台股多頭持續-新聞內容-基金 - MoneyDJ
+摘要：新興題材：MoneyDJ 相關新聞集中在：《台股盤後》收跌1079點、失守41K；週K連二紅- 新聞 - MoneyDJ；台股高息ETF抗震跟漲受青睞00919奪下人氣王- 新聞 - MoneyDJ；國票證券：台股短線盤勢仍將有所震盪- 新聞 - MoneyDJ
 
 ### 相關公司
 
@@ -266,16 +264,13 @@
 
 ### 主要來源
 
-- [統一投顧：台股2027先蹲後跳，上看5萬4千點 - 台股 - 新聞 - MoneyDJ](https://news.google.com/rss/articles/CBMiggFBVV95cUxNX2xSVndIcGtPdVp0aDlqWHBnanNUZ3ZZUGlDWGtqUmpfRVdkWUJUT093d1JtQ0pNUlJYYjhlYi1XcF9vbHYtQnRfeHdrbi1jbFV6cHJEd2JXTW1ZWDAtNWx4ZmNUT0NqMUNSZVp4WGJGS1gyalJEN2dNejdqamhDSGNn?oc=5) - https://news.google.com/rss/search?q=site%3Amoneydj.com%20%E5%8F%B0%E8%82%A1%20OR%20%E5%80%8B%E8%82%A1%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 07:21:00 GMT
-- [《台股盤後》開低走高 量縮收漲791點/重返42K - MoneyDJ](https://news.google.com/rss/articles/CBMikgFBVV95cUxNSnRqVk9BLVdHMkJabmZBVlUxZkRsZUxwZ0hMdGQtWjlHcElsYl9TZGpCZHl6eG9veWlSTFRNalk1RFZtRjNoRTA3MFlxbzF6a1N1eUJVV1hreXFHZkljeUZGZ2NMa2tSMHlyZmdGWElPd01XVTdpejd6TUV2alN3NzRRWUg2S1ZwTWxuVjQxdUJyQQ?oc=5) - https://news.google.com/rss/search?q=site%3Amoneydj.com%20%E5%8F%B0%E8%82%A1%20OR%20%E5%80%8B%E8%82%A1%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 07:36:00 GMT
-- [年底震盪加劇 凱基看好明年台股多頭持續-新聞內容-基金 - MoneyDJ](https://news.google.com/rss/articles/CBMikAFBVV95cUxPXzgwU1pOVzZOVDNhb1RYZkkxNnhWVkhZVlIxWTdLbGtPTVlzZ1RZOGIzbE8zVHZjY1JtY3RZeHNoRXBhM0ZxQmhvVWRFVkpVWXdEYTlUU0NxX21odmU0RFZVZGxQWW4xM3NXb0JOYXQ4VHZ1R3BHOW5vVTIwY3pwekZVTEFqeU9ZRU5WdGJhOHI?oc=5) - https://news.google.com/rss/search?q=site%3Amoneydj.com%20%E5%8F%B0%E8%82%A1%20OR%20%E5%80%8B%E8%82%A1%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Thu, 03 Dec 2026 03:58:00 GMT
+- [《台股盤後》收跌1079點、失守41K；週K連二紅- 新聞 - MoneyDJ](https://news.google.com/rss/articles/CBMikgFBVV95cUxONGFrb2F0NHdxMWtaTUhoc0hkWnZTSl9YMTRiOVNoRkJEYmcxczlnZ2xpTW1oRkNTN0hmWmdpTnZpaTZ4MFF0TEIwTldJNnZlemRXVHR5T0V6VjJ3YVFMUVYxUzJmZU1pUEp1MFQyMlZ0QmlGREpGY042UVM3YWg5VlJTemNfSVVlMVhjM2FDa0ZNZw?oc=5) - https://news.google.com/rss/search?q=site%3Amoneydj.com%20%E5%8F%B0%E8%82%A1%20OR%20%E5%80%8B%E8%82%A1%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Fri, 04 Dec 2026 08:11:00 GMT
+- [台股高息ETF抗震跟漲受青睞00919奪下人氣王- 新聞 - MoneyDJ](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMXdSZ2Rmd2stQXVZU2NyamMwZjVDUkRmdnY5Rk5NTk9QN01CbU9STTRodXRsekRqVlYyNGdNM3p6RjMwbWVTNklFZGxNYnZwVXBoLUhnU3lGNmFLcW51aVhJSk5SOEJObHBPOWRJbU9ncEllWDd1UGV1WkEyVjY2ZFlqSl94MUFRREpvejdXb2NFUQ?oc=5) - https://news.google.com/rss/search?q=site%3Amoneydj.com%20%E5%8F%B0%E8%82%A1%20OR%20%E5%80%8B%E8%82%A1%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Fri, 04 Dec 2026 04:28:00 GMT
+- [國票證券：台股短線盤勢仍將有所震盪- 新聞 - MoneyDJ](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcTA4QXJCQXEyRDh1YkloMF8wNElKdHN1SnNsTjgwQm94YXhmazY2bm9QNHFzRjdKMmhaRFJlQ0p4QzhvR3ZDcjhhemliWDZQbG9NbFU5Z3Vsc04xTnp5bjZ2MjBfVnhKM1VHRERnbktxLTBCWHZfLTRNYVRyU3YwYzluZjVNWEVQWW1yR3J2dkJjZw?oc=5) - https://news.google.com/rss/search?q=site%3Amoneydj.com%20%E5%8F%B0%E8%82%A1%20OR%20%E5%80%8B%E8%82%A1%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant Fri, 04 Dec 2026 00:57:00 GMT
 
 ## 資料缺口與需人工確認
 
-- Google News 財經來源抓取失敗：site:investing.com economic calendar OR CPI OR rate decision OR PMI OR GDP，原因：HTTP Error 429: Too Many Requests
-- Google News 財經來源抓取失敗：site:nasdaq.com earnings OR dividend OR IPO OR split，原因：HTTP Error 429: Too Many Requests
-- Google News 財經來源抓取失敗：site:reuters.com markets OR stocks OR earnings OR revenue OR semiconductor OR AI，原因：HTTP Error 429: Too Many Requests
-- Google News 財經來源抓取失敗：site:technews.tw 半導體 OR AI OR 晶片 OR 先進封裝 OR 伺服器，原因：HTTP Error 429: Too Many Requests
+- RSS 抓取失敗：https://m.cnyes.com/news/cat/tw_stock?type=rss，原因：HTTP Error 502: Bad Gateway
 - RSS 抓取失敗：https://tw.stock.yahoo.com/rss?category=intl-markets，原因：HTTP Error 404: Not Found
 - RSS 抓取失敗：https://tw.stock.yahoo.com/rss?category=news，原因：HTTP Error 404: Not Found
 - RSS 抓取失敗：https://tw.stock.yahoo.com/rss?category=research，原因：HTTP Error 404: Not Found

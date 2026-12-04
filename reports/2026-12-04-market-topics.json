@@ -3,7 +3,7 @@
   "topics": [
     {
       "name": "記憶體與 HBM 供應鏈",
-      "score": 5,
+      "score": 7,
       "direction": "中性",
       "sentiment_score": 0,
       "companies": [
@@ -29,11 +29,11 @@
           "name_en": "SanDisk",
           "relation_type": "新聞直接提及",
           "directional_confidence": "0.00",
-          "return_3d": "+12.57%",
-          "return_5d": "+37.37%",
-          "current_price": "101.12",
+          "return_3d": "-6.67%",
+          "return_5d": "-19.45%",
+          "current_price": "94.39",
           "all_time_high": "291.88",
-          "drawdown_from_high": "-65.36%",
+          "drawdown_from_high": "-67.66%",
           "all_time_high_date": "2026-06-25",
           "price_validation": "不適用"
         },
@@ -56,7 +56,7 @@
     },
     {
       "name": "半導體與晶片供應鏈",
-      "score": 6,
+      "score": 8,
       "direction": "中性",
       "sentiment_score": 0,
       "companies": [
@@ -112,11 +112,11 @@
           "name_en": "Taiwan Semiconductor Manufacturing",
           "relation_type": "新聞直接提及",
           "directional_confidence": "0.00",
-          "return_3d": "+1.54%",
-          "return_5d": "+7.93%",
-          "current_price": "2,315.00",
+          "return_3d": "-0.88%",
+          "return_5d": "+3.67%",
+          "current_price": "2,260.00",
           "all_time_high": "2,480.00",
-          "drawdown_from_high": "-6.65%",
+          "drawdown_from_high": "-8.87%",
           "all_time_high_date": "2026-08-31",
           "price_validation": "不適用"
         },
@@ -127,11 +127,11 @@
           "name_en": "United Microelectronics",
           "relation_type": "產業/供應鏈推估",
           "directional_confidence": "0.00",
-          "return_3d": "+3.38%",
-          "return_5d": "+6.64%",
-          "current_price": "94.70",
+          "return_3d": "-3.48%",
+          "return_5d": "+4.57%",
+          "current_price": "91.50",
           "all_time_high": "164.50",
-          "drawdown_from_high": "-42.43%",
+          "drawdown_from_high": "-44.38%",
           "all_time_high_date": "2026-05-31",
           "price_validation": "不適用"
         },
@@ -157,11 +157,11 @@
           "name_en": "SanDisk",
           "relation_type": "產業/供應鏈推估",
           "directional_confidence": "0.00",
-          "return_3d": "+12.57%",
-          "return_5d": "+37.37%",
-          "current_price": "101.12",
+          "return_3d": "-6.67%",
+          "return_5d": "-19.45%",
+          "current_price": "94.39",
           "all_time_high": "291.88",
-          "drawdown_from_high": "-65.36%",
+          "drawdown_from_high": "-67.66%",
           "all_time_high_date": "2026-06-25",
           "price_validation": "不適用"
         },
@@ -178,6 +178,44 @@
           "all_time_high": "446.77",
           "drawdown_from_high": "-22.98%",
           "all_time_high_date": "2026-05-01",
+          "price_validation": "不適用"
+        }
+      ]
+    },
+    {
+      "name": "散熱與液冷供應鏈",
+      "score": 4,
+      "direction": "中性",
+      "sentiment_score": 0,
+      "companies": [
+        {
+          "market": "TW",
+          "ticker": "3017",
+          "name_zh": "奇鋐",
+          "name_en": "AVC",
+          "relation_type": "新聞直接提及",
+          "directional_confidence": "0.00",
+          "return_3d": "-1.55%",
+          "return_5d": "+1.78%",
+          "current_price": "2,855.00",
+          "all_time_high": "3,435.00",
+          "drawdown_from_high": "-16.89%",
+          "all_time_high_date": "2026-08-31",
+          "price_validation": "不適用"
+        },
+        {
+          "market": "US",
+          "ticker": "NVDA",
+          "name_zh": "輝達",
+          "name_en": "NVIDIA",
+          "relation_type": "新聞直接提及",
+          "directional_confidence": "0.00",
+          "return_3d": "-26.42%",
+          "return_5d": "-31.80%",
+          "current_price": "150.57",
+          "all_time_high": "228.38",
+          "drawdown_from_high": "-34.07%",
+          "all_time_high_date": "2026-09-01",
           "price_validation": "不適用"
         }
       ]
@@ -206,11 +244,87 @@
       ]
     },
     {
-      "name": "AI 伺服器與資料中心",
-      "score": 19,
-      "direction": "正向",
-      "sentiment_score": 3,
+      "name": "新興題材：法人點名2散熱",
+      "score": 1,
+      "direction": "中性",
+      "sentiment_score": 0,
       "companies": [
+        {
+          "market": "US",
+          "ticker": "NVDA",
+          "name_zh": "輝達",
+          "name_en": "NVIDIA",
+          "relation_type": "新聞直接提及",
+          "directional_confidence": "0.00",
+          "return_3d": "-26.42%",
+          "return_5d": "-31.80%",
+          "current_price": "150.57",
+          "all_time_high": "228.38",
+          "drawdown_from_high": "-34.07%",
+          "all_time_high_date": "2026-09-01",
+          "price_validation": "不適用"
+        },
+        {
+          "market": "TW",
+          "ticker": "3017",
+          "name_zh": "奇鋐",
+          "name_en": "AVC",
+          "relation_type": "新聞直接提及",
+          "directional_confidence": "0.00",
+          "return_3d": "-1.55%",
+          "return_5d": "+1.78%",
+          "current_price": "2,855.00",
+          "all_time_high": "3,435.00",
+          "drawdown_from_high": "-16.89%",
+          "all_time_high_date": "2026-08-31",
+          "price_validation": "不適用"
+        }
+      ]
+    },
+    {
+      "name": "綜合市場情緒",
+      "score": 40,
+      "direction": "負向",
+      "sentiment_score": -1,
+      "companies": [
+        {
+          "market": "TW",
+          "ticker": "2330",
+          "name_zh": "台積電",
+          "name_en": "Taiwan Semiconductor Manufacturing",
+          "relation_type": "新聞直接提及",
+          "directional_confidence": "-0.37",
+          "return_3d": "-0.88%",
+          "return_5d": "+3.67%",
+          "current_price": "2,260.00",
+          "all_time_high": "2,480.00",
+          "drawdown_from_high": "-8.87%",
+          "all_time_high_date": "2026-08-31",
+          "price_validation": "未明確"
+        }
+      ]
+    },
+    {
+      "name": "AI 伺服器與資料中心",
+      "score": 13,
+      "direction": "正向",
+      "sentiment_score": 1,
+      "companies": [
+        {
+          "market": "US",
+          "ticker": "NVDA",
+          "name_zh": "輝達",
+          "name_en": "NVIDIA",
+          "relation_type": "新聞直接提及",
+          "directional_confidence": "+0.27",
+          "return_3d": "-26.42%",
+          "return_5d": "-31.80%",
+          "current_price": "150.57",
+          "all_time_high": "228.38",
+          "drawdown_from_high": "-34.07%",
+          "all_time_high_date": "2026-09-01",
+          "price_validation": "背離"
+        },
         {
           "market": "US",
           "ticker": "INTC",
@@ -232,29 +346,29 @@
           "name_zh": "台積電",
           "name_en": "Taiwan Semiconductor Manufacturing",
           "relation_type": "新聞直接提及",
-          "directional_confidence": "+0.53",
-          "return_3d": "+1.54%",
-          "return_5d": "+7.93%",
-          "current_price": "2,315.00",
+          "directional_confidence": "+0.40",
+          "return_3d": "-0.88%",
+          "return_5d": "+3.67%",
+          "current_price": "2,260.00",
           "all_time_high": "2,480.00",
-          "drawdown_from_high": "-6.65%",
+          "drawdown_from_high": "-8.87%",
           "all_time_high_date": "2026-08-31",
-          "price_validation": "同向"
+          "price_validation": "未明確"
         },
         {
           "market": "US",
-          "ticker": "NVDA",
-          "name_zh": "輝達",
-          "name_en": "NVIDIA",
-          "relation_type": "產業/供應鏈推估",
-          "directional_confidence": "+0.03",
-          "return_3d": "-26.42%",
-          "return_5d": "-31.80%",
-          "current_price": "150.57",
-          "all_time_high": "228.38",
-          "drawdown_from_high": "-34.07%",
-          "all_time_high_date": "2026-09-01",
-          "price_validation": "背離"
+          "ticker": "TSLA",
+          "name_zh": "特斯拉",
+          "name_en": "Tesla",
+          "relation_type": "新聞直接提及",
+          "directional_confidence": "+0.42",
+          "return_3d": "+6.24%",
+          "return_5d": "+15.44%",
+          "current_price": "424.76",
+          "all_time_high": "456.56",
+          "drawdown_from_high": "-6.97%",
+          "all_time_high_date": "2025-10-01",
+          "price_validation": "同向"
         },
         {
           "market": "US",
@@ -308,143 +422,15 @@
           "name_en": "ASE Technology",
           "relation_type": "產業/供應鏈推估",
           "directional_confidence": "+0.04",
-          "return_3d": "+4.44%",
-          "return_5d": "+15.07%",
-          "current_price": "588.00",
+          "return_3d": "+1.40%",
+          "return_5d": "+12.65%",
+          "current_price": "579.00",
           "all_time_high": "703.00",
-          "drawdown_from_high": "-16.36%",
+          "drawdown_from_high": "-17.64%",
           "all_time_high_date": "2026-08-31",
           "price_validation": "同向"
-        },
-        {
-          "market": "TW",
-          "ticker": "2454",
-          "name_zh": "聯發科",
-          "name_en": "MediaTek",
-          "relation_type": "產業/供應鏈推估",
-          "directional_confidence": "+0.03",
-          "return_3d": "0.00%",
-          "return_5d": "+7.83%",
-          "current_price": "3,995.00",
-          "all_time_high": "4,920.00",
-          "drawdown_from_high": "-18.80%",
-          "all_time_high_date": "2026-08-31",
-          "price_validation": "未明確"
         }
       ]
-    },
-    {
-      "name": "散熱與液冷供應鏈",
-      "score": 3,
-      "direction": "正向",
-      "sentiment_score": 1,
-      "companies": [
-        {
-          "market": "TW",
-          "ticker": "3017",
-          "name_zh": "奇鋐",
-          "name_en": "AVC",
-          "relation_type": "新聞直接提及",
-          "directional_confidence": "+0.43",
-          "return_3d": "+0.83%",
-          "return_5d": "+8.94%",
-          "current_price": "3,045.00",
-          "all_time_high": "3,435.00",
-          "drawdown_from_high": "-11.35%",
-          "all_time_high_date": "2026-08-31",
-          "price_validation": "未明確"
-        },
-        {
-          "market": "US",
-          "ticker": "NVDA",
-          "name_zh": "輝達",
-          "name_en": "NVIDIA",
-          "relation_type": "新聞直接提及",
-          "directional_confidence": "+0.24",
-          "return_3d": "-26.42%",
-          "return_5d": "-31.80%",
-          "current_price": "150.57",
-          "all_time_high": "228.38",
-          "drawdown_from_high": "-34.07%",
-          "all_time_high_date": "2026-09-01",
-          "price_validation": "背離"
-        }
-      ]
-    },
-    {
-      "name": "關稅與供應鏈轉移",
-      "score": 3,
-      "direction": "正向",
-      "sentiment_score": 1,
-      "companies": [
-        {
-          "market": "US",
-          "ticker": "NVDA",
-          "name_zh": "輝達",
-          "name_en": "NVIDIA",
-          "relation_type": "新聞直接提及",
-          "directional_confidence": "+0.24",
-          "return_3d": "-26.42%",
-          "return_5d": "-31.80%",
-          "current_price": "150.57",
-          "all_time_high": "228.38",
-          "drawdown_from_high": "-34.07%",
-          "all_time_high_date": "2026-09-01",
-          "price_validation": "背離"
-        },
-        {
-          "market": "TW",
-          "ticker": "3017",
-          "name_zh": "奇鋐",
-          "name_en": "AVC",
-          "relation_type": "新聞直接提及",
-          "directional_confidence": "+0.32",
-          "return_3d": "+0.83%",
-          "return_5d": "+8.94%",
-          "current_price": "3,045.00",
-          "all_time_high": "3,435.00",
-          "drawdown_from_high": "-11.35%",
-          "all_time_high_date": "2026-08-31",
-          "price_validation": "未明確"
-        },
-        {
-          "market": "US",
-          "ticker": "AAPL",
-          "name_zh": "蘋果",
-          "name_en": "Apple",
-          "relation_type": "產業/供應鏈推估",
-          "directional_confidence": "0.00",
-          "return_3d": "+9.47%",
-          "return_5d": "+31.29%",
-          "current_price": "346.85",
-          "all_time_high": "354.00",
-          "drawdown_from_high": "-2.02%",
-          "all_time_high_date": "2026-09-01",
-          "price_validation": "不適用"
-        },
-        {
-          "market": "TW",
-          "ticker": "2317",
-          "name_zh": "鴻海",
-          "name_en": "Foxconn",
-          "relation_type": "產業/供應鏈推估",
-          "directional_confidence": "0.00",
-          "return_3d": "+0.22%",
-          "return_5d": "+5.31%",
-          "current_price": "228.00",
-          "all_time_high": "289.00",
-          "drawdown_from_high": "-21.11%",
-          "all_time_high_date": "2026-04-30",
-          "price_validation": "不適用"
-        }
-      ]
-    },
-    {
-      "name": "綜合市場情緒",
-      "score": 39,
-      "direction": "正向",
-      "sentiment_score": 1,
-      "companies": []
     },
     {
       "name": "新興題材：MoneyDJ",
@@ -455,15 +441,15 @@
     }
   ],
   "market_validation": {
-    "sample_count_3d": 13,
-    "sample_count_5d": 12,
-    "correlation_3d": -0.0332,
-    "correlation_5d": 0.2737,
+    "sample_count_3d": 10,
+    "sample_count_5d": 9,
+    "correlation_3d": -0.1215,
+    "correlation_5d": 0.2987,
     "aligned_count": 5,
-    "diverged_count": 5,
-    "unclear_count": 3,
-    "validated_count": 13,
-    "aligned_ratio": 0.3846,
+    "diverged_count": 3,
+    "unclear_count": 2,
+    "validated_count": 10,
+    "aligned_ratio": 0.5,
     "topics": [
       {
         "topic": "記憶體與 HBM 供應鏈",
@@ -490,6 +476,18 @@
         "market_confirmation_score": null
       },
       {
+        "topic": "散熱與液冷供應鏈",
+        "company_count": 2,
+        "validated_count": 0,
+        "aligned_count": 0,
+        "diverged_count": 0,
+        "unclear_count": 0,
+        "aligned_ratio": null,
+        "avg_directional_return_3d": null,
+        "avg_directional_return_5d": null,
+        "market_confirmation_score": null
+      },
+      {
         "topic": "新興題材：TradingKey",
         "company_count": 1,
         "validated_count": 0,
@@ -502,44 +500,8 @@
         "market_confirmation_score": null
       },
       {
-        "topic": "AI 伺服器與資料中心",
-        "company_count": 8,
-        "validated_count": 8,
-        "aligned_count": 4,
-        "diverged_count": 3,
-        "unclear_count": 1,
-        "aligned_ratio": 0.5,
-        "avg_directional_return_3d": -6.025,
-        "avg_directional_return_5d": 7.02,
-        "market_confirmation_score": 16.925
-      },
-      {
-        "topic": "散熱與液冷供應鏈",
+        "topic": "新興題材：法人點名2散熱",
         "company_count": 2,
-        "validated_count": 2,
-        "aligned_count": 0,
-        "diverged_count": 1,
-        "unclear_count": 1,
-        "aligned_ratio": 0.0,
-        "avg_directional_return_3d": -12.795,
-        "avg_directional_return_5d": -11.43,
-        "market_confirmation_score": 0.0
-      },
-      {
-        "topic": "關稅與供應鏈轉移",
-        "company_count": 4,
-        "validated_count": 2,
-        "aligned_count": 0,
-        "diverged_count": 1,
-        "unclear_count": 1,
-        "aligned_ratio": 0.0,
-        "avg_directional_return_3d": -12.795,
-        "avg_directional_return_5d": -11.43,
-        "market_confirmation_score": 0.0
-      },
-      {
-        "topic": "綜合市場情緒",
-        "company_count": 0,
         "validated_count": 0,
         "aligned_count": 0,
         "diverged_count": 0,
@@ -548,6 +510,30 @@
         "avg_directional_return_3d": null,
         "avg_directional_return_5d": null,
         "market_confirmation_score": null
+      },
+      {
+        "topic": "綜合市場情緒",
+        "company_count": 1,
+        "validated_count": 1,
+        "aligned_count": 0,
+        "diverged_count": 0,
+        "unclear_count": 1,
+        "aligned_ratio": 0.0,
+        "avg_directional_return_3d": 0.88,
+        "avg_directional_return_5d": -3.67,
+        "market_confirmation_score": 2.64
+      },
+      {
+        "topic": "AI 伺服器與資料中心",
+        "company_count": 8,
+        "validated_count": 8,
+        "aligned_count": 4,
+        "diverged_count": 3,
+        "unclear_count": 1,
+        "aligned_ratio": 0.5,
+        "avg_directional_return_3d": -5.9275,
+        "avg_directional_return_5d": 7.1529,
+        "market_confirmation_score": 17.2175
       },
       {
         "topic": "新興題材：MoneyDJ",
@@ -566,21 +552,21 @@
   "backtest_summary": {
     "date": "2026-12-04",
     "days": 5,
-    "correlation_3d": -0.2001,
-    "correlation_5d": -0.1621,
-    "aligned_ratio": 0.4444,
-    "direction_accuracy": 0.4444,
-    "confidence_calibration": -0.2001,
-    "calibration_strategy": "方向與信心皆需修正",
+    "correlation_3d": -0.0317,
+    "correlation_5d": -0.056,
+    "aligned_ratio": 0.3571,
+    "direction_accuracy": 0.3571,
+    "confidence_calibration": -0.0317,
+    "calibration_strategy": "低相關",
     "overconfident_misses": [],
-    "validated_count": 27,
+    "validated_count": 14,
     "updated": false,
-    "adjustment_strategy": "方向與信心皆需修正",
-    "reason": "近 5 日方向與信心排序皆偏弱，降低方向詞與供應鏈推估權重，並加重背離扣分。；關鍵詞×公司後續樣本有效 0 筆，未達 30 筆，不調整樣本權重",
+    "adjustment_strategy": "樣本不足",
+    "reason": "近 5 日有效樣本 14 筆，低於 15 筆門檻，暫不調整權重。",
     "keyword_company_learning": {
       "sample_count": 5000,
       "valid_sample_count": 0,
-      "pending_sample_count": 1140,
+      "pending_sample_count": 1136,
       "hit_rate_5d": null,
       "confidence_correlation_5d": null,
       "avg_directional_return_5d": null,
@@ -591,7 +577,7 @@
   "keyword_company_learning": {
     "sample_count": 5000,
     "valid_sample_count": 0,
-    "pending_sample_count": 1140,
+    "pending_sample_count": 1136,
     "hit_rate_5d": null,
     "confidence_correlation_5d": null,
     "avg_directional_return_5d": null,
@@ -706,10 +692,7 @@
     }
   ],
   "data_gaps": [
-    "Google News 財經來源抓取失敗：site:investing.com economic calendar OR CPI OR rate decision OR PMI OR GDP，原因：HTTP Error 429: Too Many Requests",
-    "Google News 財經來源抓取失敗：site:nasdaq.com earnings OR dividend OR IPO OR split，原因：HTTP Error 429: Too Many Requests",
-    "Google News 財經來源抓取失敗：site:reuters.com markets OR stocks OR earnings OR revenue OR semiconductor OR AI，原因：HTTP Error 429: Too Many Requests",
-    "Google News 財經來源抓取失敗：site:technews.tw 半導體 OR AI OR 晶片 OR 先進封裝 OR 伺服器，原因：HTTP Error 429: Too Many Requests",
+    "RSS 抓取失敗：https://m.cnyes.com/news/cat/tw_stock?type=rss，原因：HTTP Error 502: Bad Gateway",
     "RSS 抓取失敗：https://tw.stock.yahoo.com/rss?category=intl-markets，原因：HTTP Error 404: Not Found",
     "RSS 抓取失敗：https://tw.stock.yahoo.com/rss?category=news，原因：HTTP Error 404: Not Found",
     "RSS 抓取失敗：https://tw.stock.yahoo.com/rss?category=research，原因：HTTP Error 404: Not Found",
