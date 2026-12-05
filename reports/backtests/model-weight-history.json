@@ -1,87 +1,5 @@
 [
   {
-    "date": "2026-09-05",
-    "aggregate": {
-      "valid_days": 2,
-      "low_confidence_days": 3,
-      "sample_count_3d": 12,
-      "sample_count_5d": 10,
-      "validated_count": 12,
-      "aligned_count": 9,
-      "diverged_count": 3,
-      "aligned_ratio": 0.75,
-      "direction_accuracy": 0.75,
-      "correlation_3d": 0.1088,
-      "correlation_5d": 0.1227,
-      "confidence_calibration": 0.1088,
-      "calibration_strategy": "弱正相關",
-      "method_quality_score": 63.2655,
-      "topic_scores": {
-        "記憶體與 HBM 供應鏈": 97.3675,
-        "散熱與液冷供應鏈": 84.07,
-        "AI 伺服器與資料中心": 47.0388
-      },
-      "relation_stats": {
-        "新聞直接提及": {
-          "validated": 3,
-          "aligned": 3,
-          "diverged": 0,
-          "aligned_ratio": 1.0
-        },
-        "產業/供應鏈推估": {
-          "validated": 9,
-          "aligned": 6,
-          "diverged": 3,
-          "aligned_ratio": 0.6667
-        }
-      },
-      "keyword_returns": {
-        "記憶體與 HBM 供應鏈": 9.9033,
-        "散熱與液冷供應鏈": 4.69,
-        "AI 伺服器與資料中心": 1.0963
-      },
-      "overconfident_misses": [],
-      "keyword_company_learning": {
-        "sample_count": 5000,
-        "valid_sample_count": 0,
-        "pending_sample_count": 886,
-        "hit_rate_5d": null,
-        "confidence_correlation_5d": null,
-        "avg_directional_return_5d": null,
-        "top_edges": [],
-        "weak_edges": []
-      },
-      "days": 5,
-      "minimum_required_samples": 15
-    },
-    "weight_adjustment": {
-      "updated": false,
-      "strategy": "樣本不足",
-      "reason": "近 5 日有效樣本 12 筆，低於 15 筆門檻，暫不調整權重。",
-      "weights_before": {
-        "news_heat_weight": 1.0,
-        "current_market_confirmation_weight": 1.5,
-        "historical_topic_score_weight": 0.8425,
-        "keyword_company_score_weight": 0.2,
-        "direct_mention_weight": 0.6,
-        "inferred_supply_chain_weight": 0.2,
-        "broad_topic_penalty": 0.5,
-        "price_divergence_penalty": 0.2
-      },
-      "weights_after": {
-        "news_heat_weight": 1.0,
-        "current_market_confirmation_weight": 1.5,
-        "historical_topic_score_weight": 0.8425,
-        "keyword_company_score_weight": 0.2,
-        "direct_mention_weight": 0.6,
-        "inferred_supply_chain_weight": 0.2,
-        "broad_topic_penalty": 0.5,
-        "price_divergence_penalty": 0.2
-      },
-      "changes": {}
-    }
-  },
-  {
     "date": "2026-09-06",
     "aggregate": {
       "valid_days": 3,
@@ -7352,6 +7270,67 @@
       "updated": false,
       "strategy": "樣本不足",
       "reason": "近 5 日有效樣本 14 筆，低於 15 筆門檻，暫不調整權重。",
+      "weights_before": {
+        "news_heat_weight": 1.0,
+        "current_market_confirmation_weight": 1.5,
+        "historical_topic_score_weight": 1.5,
+        "keyword_company_score_weight": 0.2,
+        "direct_mention_weight": 0.6,
+        "inferred_supply_chain_weight": 0.2,
+        "broad_topic_penalty": 0.5,
+        "price_divergence_penalty": 0.2
+      },
+      "weights_after": {
+        "news_heat_weight": 1.0,
+        "current_market_confirmation_weight": 1.5,
+        "historical_topic_score_weight": 1.5,
+        "keyword_company_score_weight": 0.2,
+        "direct_mention_weight": 0.6,
+        "inferred_supply_chain_weight": 0.2,
+        "broad_topic_penalty": 0.5,
+        "price_divergence_penalty": 0.2
+      },
+      "changes": {}
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "aggregate": {
+      "valid_days": 0,
+      "low_confidence_days": 5,
+      "sample_count_3d": 0,
+      "sample_count_5d": 0,
+      "validated_count": 0,
+      "aligned_count": 0,
+      "diverged_count": 0,
+      "aligned_ratio": null,
+      "direction_accuracy": null,
+      "correlation_3d": null,
+      "correlation_5d": null,
+      "confidence_calibration": null,
+      "calibration_strategy": "樣本不足",
+      "method_quality_score": null,
+      "topic_scores": {},
+      "relation_stats": {},
+      "keyword_returns": {},
+      "overconfident_misses": [],
+      "keyword_company_learning": {
+        "sample_count": 5000,
+        "valid_sample_count": 0,
+        "pending_sample_count": 1082,
+        "hit_rate_5d": null,
+        "confidence_correlation_5d": null,
+        "avg_directional_return_5d": null,
+        "top_edges": [],
+        "weak_edges": []
+      },
+      "days": 5,
+      "minimum_required_samples": 15
+    },
+    "weight_adjustment": {
+      "updated": false,
+      "strategy": "樣本不足",
+      "reason": "近 5 日有效樣本 0 筆，低於 15 筆門檻，暫不調整權重。",
       "weights_before": {
         "news_heat_weight": 1.0,
         "current_market_confirmation_weight": 1.5,
