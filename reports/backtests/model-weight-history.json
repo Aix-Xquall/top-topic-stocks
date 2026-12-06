@@ -1,100 +1,5 @@
 [
   {
-    "date": "2026-09-06",
-    "aggregate": {
-      "valid_days": 3,
-      "low_confidence_days": 2,
-      "sample_count_3d": 23,
-      "sample_count_5d": 19,
-      "validated_count": 23,
-      "aligned_count": 13,
-      "diverged_count": 7,
-      "aligned_ratio": 0.5652,
-      "direction_accuracy": 0.5652,
-      "correlation_3d": -0.0203,
-      "correlation_5d": -0.3206,
-      "confidence_calibration": -0.0203,
-      "calibration_strategy": "低相關",
-      "method_quality_score": 52.0009,
-      "topic_scores": {
-        "記憶體與 HBM 供應鏈": 94.735,
-        "散熱與液冷供應鏈": 84.07,
-        "AI 伺服器與資料中心": 47.0388,
-        "新興題材：鴻海8月營收": 0.0,
-        "半導體與晶片供應鏈": 0.0,
-        "新興題材：能見度優於上月AI需求": 0.0,
-        "新興題材：創同期新高AI伺服器需求": 0.0
-      },
-      "relation_stats": {
-        "新聞直接提及": {
-          "validated": 6,
-          "aligned": 2,
-          "diverged": 1,
-          "aligned_ratio": 0.3333
-        },
-        "產業/供應鏈推估": {
-          "validated": 17,
-          "aligned": 11,
-          "diverged": 6,
-          "aligned_ratio": 0.6471
-        }
-      },
-      "keyword_returns": {
-        "記憶體與 HBM 供應鏈": 8.245,
-        "散熱與液冷供應鏈": 4.69,
-        "AI 伺服器與資料中心": 1.0963,
-        "新興題材：鴻海8月營收": 0.0,
-        "新興題材：能見度優於上月AI需求": 0.0,
-        "新興題材：創同期新高AI伺服器需求": 0.0,
-        "半導體與晶片供應鏈": -2.32
-      },
-      "overconfident_misses": [],
-      "keyword_company_learning": {
-        "sample_count": 5000,
-        "valid_sample_count": 0,
-        "pending_sample_count": 889,
-        "hit_rate_5d": null,
-        "confidence_correlation_5d": null,
-        "avg_directional_return_5d": null,
-        "top_edges": [],
-        "weak_edges": []
-      },
-      "days": 5,
-      "minimum_required_samples": 15
-    },
-    "weight_adjustment": {
-      "updated": true,
-      "strategy": "低相關",
-      "reason": "近 5 日信心分數與股價關係偏低，提高價格確認，降低寬題材推估。；關鍵詞×公司後續樣本有效 0 筆，未達 30 筆，不調整樣本權重",
-      "weights_before": {
-        "news_heat_weight": 1.0,
-        "current_market_confirmation_weight": 1.5,
-        "historical_topic_score_weight": 0.8425,
-        "keyword_company_score_weight": 0.2,
-        "direct_mention_weight": 0.6,
-        "inferred_supply_chain_weight": 0.2,
-        "broad_topic_penalty": 0.5,
-        "price_divergence_penalty": 0.2
-      },
-      "weights_after": {
-        "news_heat_weight": 1.0,
-        "current_market_confirmation_weight": 1.5,
-        "historical_topic_score_weight": 0.8846,
-        "keyword_company_score_weight": 0.2,
-        "direct_mention_weight": 0.6,
-        "inferred_supply_chain_weight": 0.2,
-        "broad_topic_penalty": 0.5,
-        "price_divergence_penalty": 0.2
-      },
-      "changes": {
-        "historical_topic_score_weight": {
-          "before": 0.8425,
-          "after": 0.8846
-        }
-      }
-    }
-  },
-  {
     "date": "2026-09-07",
     "aggregate": {
       "valid_days": 3,
@@ -7352,6 +7257,99 @@
         "price_divergence_penalty": 0.2
       },
       "changes": {}
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "aggregate": {
+      "valid_days": 2,
+      "low_confidence_days": 3,
+      "sample_count_3d": 16,
+      "sample_count_5d": 12,
+      "validated_count": 16,
+      "aligned_count": 6,
+      "diverged_count": 8,
+      "aligned_ratio": 0.375,
+      "direction_accuracy": 0.375,
+      "correlation_3d": 0.401,
+      "correlation_5d": 0.7492,
+      "confidence_calibration": 0.401,
+      "calibration_strategy": "正相關",
+      "method_quality_score": 57.0313,
+      "topic_scores": {
+        "AI 伺服器與資料中心": 82.5,
+        "半導體與晶片供應鏈": 0.0,
+        "關稅與供應鏈轉移": 0.0,
+        "新興題材：鴻海前11月營收": 0.0,
+        "新興題材：11月營收": 0.0,
+        "新興題材：超微供應鏈": 0.0
+      },
+      "relation_stats": {
+        "新聞直接提及": {
+          "validated": 10,
+          "aligned": 2,
+          "diverged": 7,
+          "aligned_ratio": 0.2
+        },
+        "產業/供應鏈推估": {
+          "validated": 6,
+          "aligned": 4,
+          "diverged": 1,
+          "aligned_ratio": 0.6667
+        }
+      },
+      "keyword_returns": {
+        "AI 伺服器與資料中心": 11.4888,
+        "半導體與晶片供應鏈": -0.88,
+        "新興題材：鴻海前11月營收": -1.55,
+        "關稅與供應鏈轉移": -18.165,
+        "新興題材：11月營收": -18.165,
+        "新興題材：超微供應鏈": -18.165
+      },
+      "overconfident_misses": [],
+      "keyword_company_learning": {
+        "sample_count": 5000,
+        "valid_sample_count": 0,
+        "pending_sample_count": 1120,
+        "hit_rate_5d": null,
+        "confidence_correlation_5d": null,
+        "avg_directional_return_5d": null,
+        "top_edges": [],
+        "weak_edges": []
+      },
+      "days": 5,
+      "minimum_required_samples": 15
+    },
+    "weight_adjustment": {
+      "updated": true,
+      "strategy": "正相關",
+      "reason": "近 5 日信心分數與後續報酬呈正相關，提高市場確認、歷史題材與直接提及權重。；關鍵詞×公司後續樣本有效 0 筆，未達 30 筆，不調整樣本權重",
+      "weights_before": {
+        "news_heat_weight": 1.0,
+        "current_market_confirmation_weight": 1.5,
+        "historical_topic_score_weight": 1.5,
+        "keyword_company_score_weight": 0.2,
+        "direct_mention_weight": 0.6,
+        "inferred_supply_chain_weight": 0.2,
+        "broad_topic_penalty": 0.5,
+        "price_divergence_penalty": 0.2
+      },
+      "weights_after": {
+        "news_heat_weight": 1.0,
+        "current_market_confirmation_weight": 1.5,
+        "historical_topic_score_weight": 1.5,
+        "keyword_company_score_weight": 0.2,
+        "direct_mention_weight": 0.618,
+        "inferred_supply_chain_weight": 0.2,
+        "broad_topic_penalty": 0.5,
+        "price_divergence_penalty": 0.2
+      },
+      "changes": {
+        "direct_mention_weight": {
+          "before": 0.6,
+          "after": 0.618
+        }
+      }
     }
   }
 ]
