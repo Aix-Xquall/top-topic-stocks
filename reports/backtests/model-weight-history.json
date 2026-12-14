@@ -1,85 +1,5 @@
 [
   {
-    "date": "2026-09-14",
-    "aggregate": {
-      "valid_days": 2,
-      "low_confidence_days": 3,
-      "sample_count_3d": 17,
-      "sample_count_5d": 13,
-      "validated_count": 17,
-      "aligned_count": 7,
-      "diverged_count": 6,
-      "aligned_ratio": 0.4118,
-      "direction_accuracy": 0.4118,
-      "correlation_3d": 0.1453,
-      "correlation_5d": -0.1365,
-      "confidence_calibration": 0.1453,
-      "calibration_strategy": "弱正相關",
-      "method_quality_score": 50.831,
-      "topic_scores": {
-        "綜合市場情緒": 77.29,
-        "AI 伺服器與資料中心": 26.25
-      },
-      "relation_stats": {
-        "新聞直接提及": {
-          "validated": 1,
-          "aligned": 1,
-          "diverged": 0,
-          "aligned_ratio": 1.0
-        },
-        "產業/供應鏈推估": {
-          "validated": 16,
-          "aligned": 6,
-          "diverged": 6,
-          "aligned_ratio": 0.375
-        }
-      },
-      "keyword_returns": {
-        "綜合市場情緒": 2.43,
-        "AI 伺服器與資料中心": 0.0
-      },
-      "overconfident_misses": [],
-      "keyword_company_learning": {
-        "sample_count": 5000,
-        "valid_sample_count": 0,
-        "pending_sample_count": 924,
-        "hit_rate_5d": null,
-        "confidence_correlation_5d": null,
-        "avg_directional_return_5d": null,
-        "top_edges": [],
-        "weak_edges": []
-      },
-      "days": 5,
-      "minimum_required_samples": 15
-    },
-    "weight_adjustment": {
-      "updated": false,
-      "strategy": "弱正相關",
-      "reason": "近 5 日方向與信心排序皆偏弱，降低方向詞與供應鏈推估權重，並加重背離扣分。；關鍵詞×公司後續樣本有效 0 筆，未達 30 筆，不調整樣本權重",
-      "weights_before": {
-        "news_heat_weight": 1.0,
-        "current_market_confirmation_weight": 1.5,
-        "historical_topic_score_weight": 1.0752,
-        "keyword_company_score_weight": 0.2,
-        "direct_mention_weight": 0.6,
-        "inferred_supply_chain_weight": 0.2,
-        "broad_topic_penalty": 0.5,
-        "price_divergence_penalty": 0.2
-      },
-      "weights_after": {
-        "news_heat_weight": 1.0,
-        "current_market_confirmation_weight": 1.5,
-        "historical_topic_score_weight": 1.0752,
-        "keyword_company_score_weight": 0.2,
-        "direct_mention_weight": 0.6,
-        "inferred_supply_chain_weight": 0.2,
-        "broad_topic_penalty": 0.5,
-        "price_divergence_penalty": 0.2
-      },
-      "changes": {}
-    }
-  },
-  {
     "date": "2026-09-15",
     "aggregate": {
       "valid_days": 2,
@@ -7330,6 +7250,99 @@
         "price_divergence_penalty": 0.2
       },
       "changes": {}
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "aggregate": {
+      "valid_days": 4,
+      "low_confidence_days": 1,
+      "sample_count_3d": 26,
+      "sample_count_5d": 20,
+      "validated_count": 26,
+      "aligned_count": 20,
+      "diverged_count": 5,
+      "aligned_ratio": 0.7692,
+      "direction_accuracy": 0.7692,
+      "correlation_3d": 0.5188,
+      "correlation_5d": -0.0538,
+      "confidence_calibration": 0.5188,
+      "calibration_strategy": "正相關",
+      "method_quality_score": 76.3321,
+      "topic_scores": {
+        "綜合市場情緒": 100.0,
+        "關稅與供應鏈轉移": 100.0,
+        "記憶體與 HBM 供應鏈": 100.0,
+        "新興題材：特尼克17日赴國會談晶片": 100.0,
+        "AI 伺服器與資料中心": 91.25,
+        "半導體與晶片供應鏈": 0.0
+      },
+      "relation_stats": {
+        "新聞直接提及": {
+          "validated": 9,
+          "aligned": 6,
+          "diverged": 3,
+          "aligned_ratio": 0.6667
+        },
+        "產業/供應鏈推估": {
+          "validated": 17,
+          "aligned": 14,
+          "diverged": 2,
+          "aligned_ratio": 0.8235
+        }
+      },
+      "keyword_returns": {
+        "綜合市場情緒": 44.16,
+        "記憶體與 HBM 供應鏈": 29.375,
+        "新興題材：特尼克17日赴國會談晶片": 21.07,
+        "關稅與供應鏈轉移": 19.82,
+        "AI 伺服器與資料中心": 15.9369,
+        "半導體與晶片供應鏈": -12.8075
+      },
+      "overconfident_misses": [],
+      "keyword_company_learning": {
+        "sample_count": 5000,
+        "valid_sample_count": 0,
+        "pending_sample_count": 1194,
+        "hit_rate_5d": null,
+        "confidence_correlation_5d": null,
+        "avg_directional_return_5d": null,
+        "top_edges": [],
+        "weak_edges": []
+      },
+      "days": 5,
+      "minimum_required_samples": 15
+    },
+    "weight_adjustment": {
+      "updated": true,
+      "strategy": "正相關",
+      "reason": "近 5 日信心分數與後續報酬呈正相關，提高市場確認、歷史題材與直接提及權重。；關鍵詞×公司後續樣本有效 0 筆，未達 30 筆，不調整樣本權重",
+      "weights_before": {
+        "news_heat_weight": 1.0,
+        "current_market_confirmation_weight": 1.5,
+        "historical_topic_score_weight": 1.5,
+        "keyword_company_score_weight": 0.2,
+        "direct_mention_weight": 0.618,
+        "inferred_supply_chain_weight": 0.2,
+        "broad_topic_penalty": 0.5,
+        "price_divergence_penalty": 0.2
+      },
+      "weights_after": {
+        "news_heat_weight": 1.0,
+        "current_market_confirmation_weight": 1.5,
+        "historical_topic_score_weight": 1.5,
+        "keyword_company_score_weight": 0.2,
+        "direct_mention_weight": 0.6365,
+        "inferred_supply_chain_weight": 0.2,
+        "broad_topic_penalty": 0.5,
+        "price_divergence_penalty": 0.2
+      },
+      "changes": {
+        "direct_mention_weight": {
+          "before": 0.618,
+          "after": 0.6365
+        }
+      }
     }
   }
 ]
