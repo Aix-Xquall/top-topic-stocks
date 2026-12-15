@@ -1,28 +1,141 @@
 {
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-15",
   "sample_count": 5000,
-  "valid_sample_count": 0,
-  "pending_sample_count": 1194,
+  "valid_sample_count": 3,
+  "pending_sample_count": 1238,
   "missing_price_sample_count": 0,
-  "neutral_sample_count": 3806,
+  "neutral_sample_count": 3759,
   "overall": {
-    "valid_count": 0,
-    "hit_rate_3d": null,
-    "hit_rate_5d": null,
-    "shrunk_hit_rate_5d": null,
-    "avg_directional_return_3d": null,
-    "avg_directional_return_5d": null,
+    "valid_count": 3,
+    "hit_rate_3d": 1.0,
+    "hit_rate_5d": 1.0,
+    "shrunk_hit_rate_5d": 0.6364,
+    "avg_directional_return_3d": 5.9452,
+    "avg_directional_return_5d": 5.0974,
     "confidence_correlation_5d": null,
     "overconfident_miss_rate_5d": null,
-    "edge_score_5d": null,
-    "last_seen": ""
+    "edge_score_5d": 73.8739,
+    "last_seen": "2026-12-07"
   },
   "groups": {
-    "keyword": {},
-    "topic": {},
-    "keyword_ticker": {},
-    "topic_ticker": {},
-    "relation_type": {}
+    "keyword": {
+      "記憶體": {
+        "valid_count": 1,
+        "hit_rate_3d": 1.0,
+        "hit_rate_5d": 1.0,
+        "shrunk_hit_rate_5d": 0.5556,
+        "avg_directional_return_3d": 5.9452,
+        "avg_directional_return_5d": 5.0974,
+        "confidence_correlation_5d": null,
+        "overconfident_miss_rate_5d": null,
+        "edge_score_5d": 66.6324,
+        "last_seen": "2026-12-07"
+      },
+      "HBM": {
+        "valid_count": 1,
+        "hit_rate_3d": 1.0,
+        "hit_rate_5d": 1.0,
+        "shrunk_hit_rate_5d": 0.5556,
+        "avg_directional_return_3d": 5.9452,
+        "avg_directional_return_5d": 5.0974,
+        "confidence_correlation_5d": null,
+        "overconfident_miss_rate_5d": null,
+        "edge_score_5d": 66.6324,
+        "last_seen": "2026-12-07"
+      },
+      "SSD": {
+        "valid_count": 1,
+        "hit_rate_3d": 1.0,
+        "hit_rate_5d": 1.0,
+        "shrunk_hit_rate_5d": 0.5556,
+        "avg_directional_return_3d": 5.9452,
+        "avg_directional_return_5d": 5.0974,
+        "confidence_correlation_5d": null,
+        "overconfident_miss_rate_5d": null,
+        "edge_score_5d": 66.6324,
+        "last_seen": "2026-12-07"
+      }
+    },
+    "topic": {
+      "記憶體與 HBM 供應鏈": {
+        "valid_count": 3,
+        "hit_rate_3d": 1.0,
+        "hit_rate_5d": 1.0,
+        "shrunk_hit_rate_5d": 0.6364,
+        "avg_directional_return_3d": 5.9452,
+        "avg_directional_return_5d": 5.0974,
+        "confidence_correlation_5d": null,
+        "overconfident_miss_rate_5d": null,
+        "edge_score_5d": 73.8739,
+        "last_seen": "2026-12-07"
+      }
+    },
+    "keyword_ticker": {
+      "記憶體|SNDK": {
+        "valid_count": 1,
+        "hit_rate_3d": 1.0,
+        "hit_rate_5d": 1.0,
+        "shrunk_hit_rate_5d": 0.5556,
+        "avg_directional_return_3d": 5.9452,
+        "avg_directional_return_5d": 5.0974,
+        "confidence_correlation_5d": null,
+        "overconfident_miss_rate_5d": null,
+        "edge_score_5d": 66.6324,
+        "last_seen": "2026-12-07"
+      },
+      "HBM|SNDK": {
+        "valid_count": 1,
+        "hit_rate_3d": 1.0,
+        "hit_rate_5d": 1.0,
+        "shrunk_hit_rate_5d": 0.5556,
+        "avg_directional_return_3d": 5.9452,
+        "avg_directional_return_5d": 5.0974,
+        "confidence_correlation_5d": null,
+        "overconfident_miss_rate_5d": null,
+        "edge_score_5d": 66.6324,
+        "last_seen": "2026-12-07"
+      },
+      "SSD|SNDK": {
+        "valid_count": 1,
+        "hit_rate_3d": 1.0,
+        "hit_rate_5d": 1.0,
+        "shrunk_hit_rate_5d": 0.5556,
+        "avg_directional_return_3d": 5.9452,
+        "avg_directional_return_5d": 5.0974,
+        "confidence_correlation_5d": null,
+        "overconfident_miss_rate_5d": null,
+        "edge_score_5d": 66.6324,
+        "last_seen": "2026-12-07"
+      }
+    },
+    "topic_ticker": {
+      "記憶體與 HBM 供應鏈|SNDK": {
+        "valid_count": 3,
+        "hit_rate_3d": 1.0,
+        "hit_rate_5d": 1.0,
+        "shrunk_hit_rate_5d": 0.6364,
+        "avg_directional_return_3d": 5.9452,
+        "avg_directional_return_5d": 5.0974,
+        "confidence_correlation_5d": null,
+        "overconfident_miss_rate_5d": null,
+        "edge_score_5d": 73.8739,
+        "last_seen": "2026-12-07"
+      }
+    },
+    "relation_type": {
+      "新聞直接提及": {
+        "valid_count": 3,
+        "hit_rate_3d": 1.0,
+        "hit_rate_5d": 1.0,
+        "shrunk_hit_rate_5d": 0.6364,
+        "avg_directional_return_3d": 5.9452,
+        "avg_directional_return_5d": 5.0974,
+        "confidence_correlation_5d": null,
+        "overconfident_miss_rate_5d": null,
+        "edge_score_5d": 73.8739,
+        "last_seen": "2026-12-07"
+      }
+    }
   },
   "top_keyword_company_edges": [],
   "weak_keyword_company_edges": []
