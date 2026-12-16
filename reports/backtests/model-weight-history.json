@@ -1,89 +1,5 @@
 [
   {
-    "date": "2026-09-16",
-    "aggregate": {
-      "valid_days": 2,
-      "low_confidence_days": 3,
-      "sample_count_3d": 16,
-      "sample_count_5d": 16,
-      "validated_count": 16,
-      "aligned_count": 6,
-      "diverged_count": 10,
-      "aligned_ratio": 0.375,
-      "direction_accuracy": 0.375,
-      "correlation_3d": -0.1485,
-      "correlation_5d": -0.1514,
-      "confidence_calibration": -0.1485,
-      "calibration_strategy": "方向與信心皆需修正",
-      "method_quality_score": 40.545,
-      "topic_scores": {
-        "AI 伺服器與資料中心": 35.0,
-        "綜合市場情緒": 0.0,
-        "半導體與晶片供應鏈": 0.0,
-        "新興題材：MoneyDJ": 0.0
-      },
-      "relation_stats": {
-        "新聞直接提及": {
-          "validated": 5,
-          "aligned": 1,
-          "diverged": 4,
-          "aligned_ratio": 0.2
-        },
-        "產業/供應鏈推估": {
-          "validated": 11,
-          "aligned": 5,
-          "diverged": 6,
-          "aligned_ratio": 0.4545
-        }
-      },
-      "keyword_returns": {
-        "AI 伺服器與資料中心": 0.0,
-        "半導體與晶片供應鏈": -2.65,
-        "新興題材：MoneyDJ": -2.65,
-        "綜合市場情緒": -4.17
-      },
-      "overconfident_misses": [],
-      "keyword_company_learning": {
-        "sample_count": 5000,
-        "valid_sample_count": 0,
-        "pending_sample_count": 926,
-        "hit_rate_5d": null,
-        "confidence_correlation_5d": null,
-        "avg_directional_return_5d": null,
-        "top_edges": [],
-        "weak_edges": []
-      },
-      "days": 5,
-      "minimum_required_samples": 15
-    },
-    "weight_adjustment": {
-      "updated": false,
-      "strategy": "方向與信心皆需修正",
-      "reason": "近 5 日方向與信心排序皆偏弱，降低方向詞與供應鏈推估權重，並加重背離扣分。；關鍵詞×公司後續樣本有效 0 筆，未達 30 筆，不調整樣本權重",
-      "weights_before": {
-        "news_heat_weight": 1.0,
-        "current_market_confirmation_weight": 1.5,
-        "historical_topic_score_weight": 1.129,
-        "keyword_company_score_weight": 0.2,
-        "direct_mention_weight": 0.6,
-        "inferred_supply_chain_weight": 0.2,
-        "broad_topic_penalty": 0.5,
-        "price_divergence_penalty": 0.2
-      },
-      "weights_after": {
-        "news_heat_weight": 1.0,
-        "current_market_confirmation_weight": 1.5,
-        "historical_topic_score_weight": 1.129,
-        "keyword_company_score_weight": 0.2,
-        "direct_mention_weight": 0.6,
-        "inferred_supply_chain_weight": 0.2,
-        "broad_topic_penalty": 0.5,
-        "price_divergence_penalty": 0.2
-      },
-      "changes": {}
-    }
-  },
-  {
     "date": "2026-09-17",
     "aggregate": {
       "valid_days": 1,
@@ -7350,6 +7266,107 @@
         "price_divergence_penalty": 0.2
       },
       "changes": {}
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "aggregate": {
+      "valid_days": 5,
+      "low_confidence_days": 0,
+      "sample_count_3d": 23,
+      "sample_count_5d": 16,
+      "validated_count": 23,
+      "aligned_count": 10,
+      "diverged_count": 7,
+      "aligned_ratio": 0.4348,
+      "direction_accuracy": 0.4348,
+      "correlation_3d": -0.1975,
+      "correlation_5d": 0.1806,
+      "confidence_calibration": -0.1975,
+      "calibration_strategy": "方向與信心皆需修正",
+      "method_quality_score": 41.4662,
+      "topic_scores": {
+        "關稅與供應鏈轉移": 100.0,
+        "新興題材：特尼克17日赴國會談晶片": 100.0,
+        "新興題材：明年營收": 73.48,
+        "AI 伺服器與資料中心": 65.0,
+        "記憶體與 HBM 供應鏈": 33.3333,
+        "新興題材：盤中剛跌停": 23.2733,
+        "新興題材：世界11月營收": 2.88,
+        "半導體與晶片供應鏈": 0.0,
+        "新興題材：MoneyDJ": 0.0,
+        "新興題材：這檔記憶體": 0.0
+      },
+      "relation_stats": {
+        "新聞直接提及": {
+          "validated": 17,
+          "aligned": 7,
+          "diverged": 6,
+          "aligned_ratio": 0.4118
+        },
+        "產業/供應鏈推估": {
+          "validated": 6,
+          "aligned": 3,
+          "diverged": 1,
+          "aligned_ratio": 0.5
+        }
+      },
+      "keyword_returns": {
+        "關稅與供應鏈轉移": 23.83,
+        "新興題材：特尼克17日赴國會談晶片": 23.83,
+        "AI 伺服器與資料中心": 12.9863,
+        "新興題材：明年營收": 1.16,
+        "新興題材：世界11月營收": 0.96,
+        "新興題材：盤中剛跌停": -0.02,
+        "記憶體與 HBM 供應鏈": -4.494,
+        "半導體與晶片供應鏈": -9.98,
+        "新興題材：這檔記憶體": -22.47,
+        "新興題材：MoneyDJ": -45.87
+      },
+      "overconfident_misses": [],
+      "keyword_company_learning": {
+        "sample_count": 5000,
+        "valid_sample_count": 3,
+        "pending_sample_count": 1247,
+        "hit_rate_5d": 1.0,
+        "confidence_correlation_5d": null,
+        "avg_directional_return_5d": 5.0974,
+        "top_edges": [],
+        "weak_edges": []
+      },
+      "days": 5,
+      "minimum_required_samples": 15
+    },
+    "weight_adjustment": {
+      "updated": true,
+      "strategy": "方向與信心皆需修正",
+      "reason": "近 5 日方向與信心排序皆偏弱，降低方向詞與供應鏈推估權重，並加重背離扣分。；關鍵詞×公司後續樣本有效 3 筆，未達 30 筆，不調整樣本權重",
+      "weights_before": {
+        "news_heat_weight": 1.0,
+        "current_market_confirmation_weight": 1.5,
+        "historical_topic_score_weight": 1.5,
+        "keyword_company_score_weight": 0.2,
+        "direct_mention_weight": 0.6365,
+        "inferred_supply_chain_weight": 0.2,
+        "broad_topic_penalty": 0.5,
+        "price_divergence_penalty": 0.2
+      },
+      "weights_after": {
+        "news_heat_weight": 1.0,
+        "current_market_confirmation_weight": 1.5,
+        "historical_topic_score_weight": 1.5,
+        "keyword_company_score_weight": 0.2,
+        "direct_mention_weight": 0.6047,
+        "inferred_supply_chain_weight": 0.2,
+        "broad_topic_penalty": 0.5,
+        "price_divergence_penalty": 0.2
+      },
+      "changes": {
+        "direct_mention_weight": {
+          "before": 0.6365,
+          "after": 0.6047
+        }
+      }
     }
   }
 ]
