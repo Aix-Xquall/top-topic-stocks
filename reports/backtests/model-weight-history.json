@@ -1,87 +1,5 @@
 [
   {
-    "date": "2026-09-19",
-    "aggregate": {
-      "valid_days": 2,
-      "low_confidence_days": 3,
-      "sample_count_3d": 14,
-      "sample_count_5d": 14,
-      "validated_count": 14,
-      "aligned_count": 6,
-      "diverged_count": 7,
-      "aligned_ratio": 0.4286,
-      "direction_accuracy": 0.4286,
-      "correlation_3d": 0.1923,
-      "correlation_5d": 0.2276,
-      "confidence_calibration": 0.1923,
-      "calibration_strategy": "弱正相關",
-      "method_quality_score": 52.9104,
-      "topic_scores": {
-        "半導體與晶片供應鏈": 100.0,
-        "新興題材：MoneyDJ": 79.27,
-        "AI 伺服器與資料中心": 24.8
-      },
-      "relation_stats": {
-        "新聞直接提及": {
-          "validated": 4,
-          "aligned": 3,
-          "diverged": 1,
-          "aligned_ratio": 0.75
-        },
-        "產業/供應鏈推估": {
-          "validated": 10,
-          "aligned": 3,
-          "diverged": 6,
-          "aligned_ratio": 0.3
-        }
-      },
-      "keyword_returns": {
-        "半導體與晶片供應鏈": 12.64,
-        "新興題材：MoneyDJ": 3.09,
-        "AI 伺服器與資料中心": -1.3608
-      },
-      "overconfident_misses": [],
-      "keyword_company_learning": {
-        "sample_count": 5000,
-        "valid_sample_count": 4,
-        "pending_sample_count": 903,
-        "hit_rate_5d": 1.0,
-        "confidence_correlation_5d": null,
-        "avg_directional_return_5d": 4.6201,
-        "top_edges": [],
-        "weak_edges": []
-      },
-      "days": 5,
-      "minimum_required_samples": 15
-    },
-    "weight_adjustment": {
-      "updated": false,
-      "strategy": "樣本不足",
-      "reason": "近 5 日有效樣本 14 筆，低於 15 筆門檻，暫不調整權重。",
-      "weights_before": {
-        "news_heat_weight": 1.0,
-        "current_market_confirmation_weight": 1.5,
-        "historical_topic_score_weight": 1.129,
-        "keyword_company_score_weight": 0.2,
-        "direct_mention_weight": 0.6,
-        "inferred_supply_chain_weight": 0.2,
-        "broad_topic_penalty": 0.5,
-        "price_divergence_penalty": 0.2
-      },
-      "weights_after": {
-        "news_heat_weight": 1.0,
-        "current_market_confirmation_weight": 1.5,
-        "historical_topic_score_weight": 1.129,
-        "keyword_company_score_weight": 0.2,
-        "direct_mention_weight": 0.6,
-        "inferred_supply_chain_weight": 0.2,
-        "broad_topic_penalty": 0.5,
-        "price_divergence_penalty": 0.2
-      },
-      "changes": {}
-    }
-  },
-  {
     "date": "2026-09-20",
     "aggregate": {
       "valid_days": 3,
@@ -7358,6 +7276,90 @@
         "sample_count": 5000,
         "valid_sample_count": 3,
         "pending_sample_count": 1272,
+        "hit_rate_5d": 1.0,
+        "confidence_correlation_5d": null,
+        "avg_directional_return_5d": 5.0974,
+        "top_edges": [],
+        "weak_edges": []
+      },
+      "days": 5,
+      "minimum_required_samples": 15
+    },
+    "weight_adjustment": {
+      "updated": false,
+      "strategy": "弱正相關",
+      "reason": "近 5 日方向與信心排序皆偏弱，降低方向詞與供應鏈推估權重，並加重背離扣分。；關鍵詞×公司後續樣本有效 3 筆，未達 30 筆，不調整樣本權重",
+      "weights_before": {
+        "news_heat_weight": 1.0,
+        "current_market_confirmation_weight": 1.5,
+        "historical_topic_score_weight": 1.5,
+        "keyword_company_score_weight": 0.2,
+        "direct_mention_weight": 0.6,
+        "inferred_supply_chain_weight": 0.2,
+        "broad_topic_penalty": 0.5,
+        "price_divergence_penalty": 0.2
+      },
+      "weights_after": {
+        "news_heat_weight": 1.0,
+        "current_market_confirmation_weight": 1.5,
+        "historical_topic_score_weight": 1.5,
+        "keyword_company_score_weight": 0.2,
+        "direct_mention_weight": 0.6,
+        "inferred_supply_chain_weight": 0.2,
+        "broad_topic_penalty": 0.5,
+        "price_divergence_penalty": 0.2
+      },
+      "changes": {}
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "aggregate": {
+      "valid_days": 3,
+      "low_confidence_days": 2,
+      "sample_count_3d": 33,
+      "sample_count_5d": 26,
+      "validated_count": 33,
+      "aligned_count": 16,
+      "diverged_count": 17,
+      "aligned_ratio": 0.4848,
+      "direction_accuracy": 0.4848,
+      "correlation_3d": 0.1157,
+      "correlation_5d": 0.0341,
+      "confidence_calibration": 0.1157,
+      "calibration_strategy": "弱正相關",
+      "method_quality_score": 52.8641,
+      "topic_scores": {
+        "記憶體與 HBM 供應鏈": 49.2634,
+        "半導體與晶片供應鏈": 45.8375,
+        "AI 伺服器與資料中心": 33.7834,
+        "綜合市場情緒": 0.0
+      },
+      "relation_stats": {
+        "新聞直接提及": {
+          "validated": 12,
+          "aligned": 7,
+          "diverged": 5,
+          "aligned_ratio": 0.5833
+        },
+        "產業/供應鏈推估": {
+          "validated": 21,
+          "aligned": 9,
+          "diverged": 12,
+          "aligned_ratio": 0.4286
+        }
+      },
+      "keyword_returns": {
+        "半導體與晶片供應鏈": 4.24,
+        "記憶體與 HBM 供應鏈": 2.408,
+        "AI 伺服器與資料中心": 0.5667,
+        "綜合市場情緒": -1.62
+      },
+      "overconfident_misses": [],
+      "keyword_company_learning": {
+        "sample_count": 5000,
+        "valid_sample_count": 3,
+        "pending_sample_count": 1264,
         "hit_rate_5d": 1.0,
         "confidence_correlation_5d": null,
         "avg_directional_return_5d": 5.0974,
