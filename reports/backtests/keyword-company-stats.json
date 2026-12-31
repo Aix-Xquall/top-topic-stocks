@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "sample_count": 5000,
   "valid_sample_count": 3,
-  "pending_sample_count": 1359,
+  "pending_sample_count": 1331,
   "missing_price_sample_count": 0,
-  "neutral_sample_count": 3638,
+  "neutral_sample_count": 3666,
   "overall": {
     "valid_count": 3,
     "hit_rate_3d": 1.0,
